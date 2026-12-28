@@ -1,0 +1,156 @@
+{
+  "name": "AutoJukti",
+  "tagline": "AutoJukti — Smart Automation for Smart Business!",
+  "about": "AI automation agency in Bangladesh. Business owners sleep, customers still get replies — comment, inbox, lead and follow-up, automatic.",
+  "links": {
+    "website": "https://autojukti.com",
+    "student_tools": "https://student.autojukti.com",
+    "facebook": "https://www.facebook.com/atuojukt",
+    "messenger": "https://m.me/atuojukt",
+    "instagram": "https://www.instagram.com/autojukti/",
+    "linkedin": "https://www.linkedin.com/company/auto-jukti/",
+    "youtube": "https://www.youtube.com/@AutoJukti",
+    "x": "https://x.com/Autojukti",
+    "email": "autojukti@gmail.com"
+  },
+  "services": [
+    {
+      "name": "Lead Gen Automation",
+      "description": "Ad, comment and form leads captured into an organised list, with an instant first reply and follow-up reminders — no lead gets lost."
+    },
+    {
+      "name": "Facebook Automation",
+      "description": "Keyword comments get a public reply and a Messenger DM with your form link, so interest turns into a saved lead."
+    },
+    {
+      "name": "Messenger Automation",
+      "description": "24/7 Messenger replies, FAQ answers and step-by-step orders, with human handover when a person is needed."
+    },
+    {
+      "name": "Website Automation System",
+      "description": "Website chat, forms, booking and notifications connected into one system."
+    },
+    {
+      "name": "Email Automation",
+      "description": "Welcome, follow-up and reminder email sequences that send themselves."
+    }
+  ],
+  "team": [
+    {
+      "name": "Md Shahriar Hossain Emon",
+      "role": "Co-founder & CEO"
+    },
+    {
+      "name": "Md Azizul Haq",
+      "role": "Co-founder & CTO"
+    },
+    {
+      "name": "Piyas Roy",
+      "role": "Co-founder & CMO"
+    },
+    {
+      "name": "Md Mridul Ahamed",
+      "role": "Co-founder & COO"
+    },
+    {
+      "name": "Md Jahidul Islam",
+      "role": "Co-founder & CFO"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "what-is-ai-automation",
+      "title": "What Is AI Automation? A Simple Guide for Bangladeshi Businesses",
+      "description": "AI automation in plain English: what it can do, what it cannot, and how to choose your first task.",
+      "category": "AI Automation",
+      "date": "2026-12-27",
+      "author": "Md Azizul Haq",
+      "read_minutes": 4
+    },
+    {
+      "slug": "facebook-comment-to-dm",
+      "title": "Facebook Comment to DM: How Keyword Automation Captures Leads",
+      "description": "How a comment with a keyword can start a Messenger chat and turn interest into a saved lead.",
+      "category": "Facebook & Messenger",
+      "date": "2026-12-27",
+      "author": "Piyas Roy",
+      "read_minutes": 4
+    },
+    {
+      "slug": "five-email-sequences",
+      "title": "5 Email Sequences Every Small Business Should Automate",
+      "description": "Welcome, follow-up, reminder, after-purchase and check-in emails, with what to write in each.",
+      "category": "Tutorials",
+      "date": "2026-12-27",
+      "author": "Md Jahidul Islam",
+      "read_minutes": 3
+    },
+    {
+      "slug": "how-we-built-student-tools",
+      "title": "How We Built Student Tools: A Free Platform for Bangladeshi Students",
+      "description": "What is inside Student Tools, the technology behind it and the thinking that guides it.",
+      "category": "Tutorials",
+      "date": "2026-12-27",
+      "author": "Md Azizul Haq",
+      "read_minutes": 3
+    },
+    {
+      "slug": "messenger-automation-vs-night-shift",
+      "title": "Messenger Automation vs Hiring a Night-Shift Employee",
+      "description": "A fair comparison of automation and a night-shift person, including when you should hire instead.",
+      "category": "Business Tips",
+      "date": "2026-12-27",
+      "author": "Md Mridul Ahamed",
+      "read_minutes": 3
+    },
+    {
+      "slug": "why-you-lose-leads-at-night",
+      "title": "Why Your Business Loses Leads at Night (and How to Fix It)",
+      "description": "Customers message after work. Here is why night-time enquiries slip away and practical ways to stop it.",
+      "category": "Lead Generation",
+      "date": "2026-12-27",
+      "author": "Md Shahriar Hossain Emon",
+      "read_minutes": 3
+    }
+  ],
+  "tools": [
+    {
+      "name": "ChatGPT",
+      "description": "Assistant for writing and questions",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "name": "Claude",
+      "description": "Assistant for analysis and coding",
+      "url": "https://claude.ai"
+    },
+    {
+      "name": "Gemini",
+      "description": "Google's AI assistant",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "name": "n8n",
+      "description": "Workflow automation builder — the tool behind our free Bangla course",
+      "url": "https://n8n.io"
+    }
+  ],
+  "tutorials": [
+    {
+      "name": "n8n Full Course Bangla (FREE) — Module 0",
+      "description": "Start the free Bangla n8n course on YouTube",
+      "url": "https://www.youtube.com/watch?v=GUKQoyhEAFU"
+    },
+    {
+      "name": "n8n Full Course Bangla — Module 1",
+      "description": "Continue the free Bangla n8n course",
+      "url": "https://youtu.be/zcfG_-Mr1YQ"
+    },
+    {
+      "name": "n8n Full Course Bangla — Module 2",
+      "description": "Build further with the free Bangla n8n course",
+      "url": "https://www.youtube.com/watch?v=J40htIsoWUs"
+    }
+  ],
+  "pricing": "No fixed public prices. Free consultation first, then an honest quote scoped to the business."
+}

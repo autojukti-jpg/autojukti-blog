@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoJukti — Explore the Future of Artificial Intelligence</title>
+<meta name="description" content="AI automation articles, tutorials and tools from AutoJukti, an AI automation agency in Bangladesh. Smart Automation for Smart Business!">
+<meta property="og:title" content="AutoJukti — Explore the Future of Artificial Intelligence">
+<meta property="og:description" content="AI automation articles, tutorials and tools from AutoJukti, Bangladesh.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://autojukti.com/">
+<meta property="og:image" content="og-image.png">
+<link rel="canonical" href="https://autojukti.com/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#090d1a;--fg:#eaf0ff;--mut:#97a3c4;--card:#121a30;--line:#25304f;--blue:#3d7bff;--cyan:#36d6e7;--vio:#9b7bff;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+.w{max-width:1100px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}header .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.logo{font:700 20px Sora,sans-serif;margin-right:auto}.logo b{color:var(--cyan)}
+nav{display:flex;gap:16px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a{color:var(--mut)}nav a:hover{color:var(--fg)}
+button,.btn{font:500 14px Inter,sans-serif;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 16px;cursor:pointer;display:inline-block}
+.pri{background:#2f66e8;border-color:#2f66e8;color:#fff}
+.hero{position:relative;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-block:72px}.hero h1{font-size:clamp(32px,6vw,58px);max-width:13em}.hero p{color:var(--mut);max-width:36em}
+section{margin-top:56px}.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feat{display:grid;gap:18px;grid-template-columns:1.7fr 1fr}.side{display:grid;gap:18px}
+@media(max-width:700px){.feat{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;transition:transform .25s;display:block}
+.card:hover{transform:perspective(700px) rotateX(3deg) translateY(-4px)}
+.cov{aspect-ratio:16/8;background:linear-gradient(135deg,#1c3b8f,#0e7f9a 60%,#5b3fb5)}
+.body{padding:14px}.body h3{font-size:16px;margin:4px 0}.big h3{font-size:24px}.meta{color:var(--mut);font-size:12px}
+.cat{color:var(--cyan);font-size:12px;font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chips span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--mut)}
+ol.rank{margin:0;padding:0;list-style:none}ol.rank li{display:flex;gap:16px;border-bottom:1px solid var(--line);padding:12px 0}ol.rank i{font:700 22px Sora;color:var(--cyan);font-style:normal}
+.news{text-align:center;padding:36px 16px}.news .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+footer{margin-top:56px;border-top:1px solid var(--line);color:var(--mut)}footer .w{padding-block:24px;display:flex;gap:16px;flex-wrap:wrap}
+.article{max-width:760px;margin:auto;padding-block:48px}.article h1{font-size:clamp(28px,5vw,44px);margin:10px 0}
+.article h2{margin:32px 0 10px}.article h3{margin:24px 0 8px}.article a{color:var(--cyan);text-decoration:underline}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">Auto<b>Jukti</b></a><nav>
+<a href="#top">Home</a><a href="#articles">Articles</a><a href="#tools">AI Tools</a>
+<a href="#tut">Tutorials</a><a href="#services">Services</a><a href="https://m.me/atuojukt">Contact</a></nav>
+<button id="th">Dark / Light</button></div></header>
+<div class="hero" id="top"><canvas id="c" aria-hidden="true"></canvas><div class="w">
+<h1>Explore the Future of Artificial Intelligence</h1>
+<p>AI automation articles, tutorials and tools from AutoJukti — an AI automation agency in Bangladesh.
+AutoJukti — Smart Automation for Smart Business!</p>
+<a class="btn pri" href="#articles">Read the Articles</a>
+<a class="btn" href="https://m.me/atuojukt">Book a Free Consultation</a></div></div>
+<main class="w">
+<section><div class="head"><h2>Featured articles</h2></div>
+<div class="feat"><a class="card big" href="articles/what-is-ai-automation.html"><div class="cov"></div><div class="body"><span class="cat">AI Automation</span><h3>What Is AI Automation? A Simple Guide for Bangladeshi Businesses</h3><p class="meta">AI automation in plain English: what it can do, what it cannot, and how to choose your first task.</p><div class="meta">Md Azizul Haq · 27 Dec 2026 · 4 min read</div></div></a><div class="side"><a class="card " href="articles/why-you-lose-leads-at-night.html"><div class="cov"></div><div class="body"><span class="cat">Lead Generation</span><h3>Why Your Business Loses Leads at Night (and How to Fix It)</h3><p class="meta">Customers message after work. Here is why night-time enquiries slip away and practical ways to stop it.</p><div class="meta">Md Shahriar Hossain Emon · 27 Dec 2026 · 3 min read</div></div></a><a class="card " href="articles/facebook-comment-to-dm.html"><div class="cov"></div><div class="body"><span class="cat">Facebook &amp; Messenger</span><h3>Facebook Comment to DM: How Keyword Automation Captures Leads</h3><p class="meta">How a comment with a keyword can start a Messenger chat and turn interest into a saved lead.</p><div class="meta">Piyas Roy · 27 Dec 2026 · 4 min read</div></div></a></div></div></section>
+
+<section id="articles"><div class="head"><h2>All articles</h2></div>
+<div class="chips"><span>AI Automation</span><span>Business Tips</span><span>Facebook &amp; Messenger</span><span>Lead Generation</span><span>Tutorials</span></div>
+<div class="g"><a class="card " href="articles/what-is-ai-automation.html"><div class="cov"></div><div class="body"><span class="cat">AI Automation</span><h3>What Is AI Automation? A Simple Guide for Bangladeshi Businesses</h3><p class="meta">AI automation in plain English: what it can do, what it cannot, and how to choose your first task.</p><div class="meta">Md Azizul Haq · 27 Dec 2026 · 4 min read</div></div></a><a class="card " href="articles/facebook-comment-to-dm.html"><div class="cov"></div><div class="body"><span class="cat">Facebook &amp; Messenger</span><h3>Facebook Comment to DM: How Keyword Automation Captures Leads</h3><p class="meta">How a comment with a keyword can start a Messenger chat and turn interest into a saved lead.</p><div class="meta">Piyas Roy · 27 Dec 2026 · 4 min read</div></div></a><a class="card " href="articles/five-email-sequences.html"><div class="cov"></div><div class="body"><span class="cat">Tutorials</span><h3>5 Email Sequences Every Small Business Should Automate</h3><p class="meta">Welcome, follow-up, reminder, after-purchase and check-in emails, with what to write in each.</p><div class="meta">Md Jahidul Islam · 27 Dec 2026 · 3 min read</div></div></a><a class="card " href="articles/how-we-built-student-tools.html"><div class="cov"></div><div class="body"><span class="cat">Tutorials</span><h3>How We Built Student Tools: A Free Platform for Bangladeshi Students</h3><p class="meta">What is inside Student Tools, the technology behind it and the thinking that guides it.</p><div class="meta">Md Azizul Haq · 27 Dec 2026 · 3 min read</div></div></a><a class="card " href="articles/messenger-automation-vs-night-shift.html"><div class="cov"></div><div class="body"><span class="cat">Business Tips</span><h3>Messenger Automation vs Hiring a Night-Shift Employee</h3><p class="meta">A fair comparison of automation and a night-shift person, including when you should hire instead.</p><div class="meta">Md Mridul Ahamed · 27 Dec 2026 · 3 min read</div></div></a><a class="card " href="articles/why-you-lose-leads-at-night.html"><div class="cov"></div><div class="body"><span class="cat">Lead Generation</span><h3>Why Your Business Loses Leads at Night (and How to Fix It)</h3><p class="meta">Customers message after work. Here is why night-time enquiries slip away and practical ways to stop it.</p><div class="meta">Md Shahriar Hossain Emon · 27 Dec 2026 · 3 min read</div></div></a></div></section>
+
+<section class="card body"><h2>Start here</h2><p class="meta">New to automation? Read these three first.</p>
+<ol class="rank"><li><i>1</i><div><a href="articles/what-is-ai-automation.html">What Is AI Automation? A Simple Guide for Bangladeshi Businesses</a><div class="meta">AI Automation · 4 min read</div></div></li><li><i>2</i><div><a href="articles/messenger-automation-vs-night-shift.html">Messenger Automation vs Hiring a Night-Shift Employee</a><div class="meta">Business Tips · 3 min read</div></div></li><li><i>3</i><div><a href="articles/five-email-sequences.html">5 Email Sequences Every Small Business Should Automate</a><div class="meta">Tutorials · 3 min read</div></div></li></ol></section>
+
+<section id="tools"><div class="head"><h2>AI tools worth knowing</h2></div><div class="g">
+<a class="card body" href="https://chatgpt.com" target="_blank" rel="noopener"><h3>ChatGPT</h3><div class="meta">Assistant for writing and questions ↗</div></a><a class="card body" href="https://claude.ai" target="_blank" rel="noopener"><h3>Claude</h3><div class="meta">Assistant for analysis and coding ↗</div></a><a class="card body" href="https://gemini.google.com" target="_blank" rel="noopener"><h3>Gemini</h3><div class="meta">Google's AI assistant ↗</div></a><a class="card body" href="https://n8n.io" target="_blank" rel="noopener"><h3>n8n</h3><div class="meta">Workflow automation builder — the tool behind our free Bangla course ↗</div></a>
+</div></section>
+
+<section id="tut"><div class="head"><h2>Tutorials</h2></div>
+<div class="chips"><span>n8n</span><span>AI Agents</span><span>API &amp; Webhooks</span><span>Prompt Engineering</span></div>
+<div class="g"><a class="card body" href="https://www.youtube.com/watch?v=GUKQoyhEAFU" target="_blank" rel="noopener"><span class="cat">YouTube · Bangla · Free</span><h3>n8n Full Course Bangla (FREE) — Module 0</h3><div class="meta">Start the free Bangla n8n course on YouTube ↗</div></a><a class="card body" href="https://youtu.be/zcfG_-Mr1YQ" target="_blank" rel="noopener"><span class="cat">YouTube · Bangla · Free</span><h3>n8n Full Course Bangla — Module 1</h3><div class="meta">Continue the free Bangla n8n course ↗</div></a><a class="card body" href="https://www.youtube.com/watch?v=J40htIsoWUs" target="_blank" rel="noopener"><span class="cat">YouTube · Bangla · Free</span><h3>n8n Full Course Bangla — Module 2</h3><div class="meta">Build further with the free Bangla n8n course ↗</div></a></div></section>
+
+<section id="services"><div class="head"><h2>What AutoJukti builds</h2>
+<a class="btn" href="https://autojukti.com">autojukti.com ↗</a></div><div class="g">
+<div class="card body"><h3>Lead Gen Automation</h3><p class="meta">Ad, comment and form leads captured into an organised list, with an instant first reply and follow-up reminders — no lead gets lost.</p></div><div class="card body"><h3>Facebook Automation</h3><p class="meta">Keyword comments get a public reply and a Messenger DM with your form link, so interest turns into a saved lead.</p></div><div class="card body"><h3>Messenger Automation</h3><p class="meta">24/7 Messenger replies, FAQ answers and step-by-step orders, with human handover when a person is needed.</p></div><div class="card body"><h3>Website Automation System</h3><p class="meta">Website chat, forms, booking and notifications connected into one system.</p></div><div class="card body"><h3>Email Automation</h3><p class="meta">Welcome, follow-up and reminder email sequences that send themselves.</p></div>
+<div class="card body"><h3>Student Tools</h3><p class="meta">Our own free platform for Bangladeshi students — CGPA/GPA calculator, CV maker, scholarships, jobs and results.</p>
+<a class="btn" href="https://student.autojukti.com">student.autojukti.com ↗</a></div>
+</div><p class="meta">No fixed public prices — every project is scoped to your business. Message us for a free consultation and an honest quote.</p></section>
+
+<section><div class="head"><h2>The team</h2></div><div class="g">
+<div class="card body"><h3>Md Shahriar Hossain Emon</h3><div class="meta">Co-founder & CEO</div></div><div class="card body"><h3>Md Azizul Haq</h3><div class="meta">Co-founder & CTO</div></div><div class="card body"><h3>Piyas Roy</h3><div class="meta">Co-founder & CMO</div></div><div class="card body"><h3>Md Mridul Ahamed</h3><div class="meta">Co-founder & COO</div></div><div class="card body"><h3>Md Jahidul Islam</h3><div class="meta">Co-founder & CFO</div></div>
+</div></section>
+
+<section class="card news"><h2>Follow AutoJukti</h2>
+<p class="meta">New articles, Bangla automation videos and tutorials — follow along, or talk to the team.</p>
+<div class="row"><a class="btn pri" href="https://www.youtube.com/@AutoJukti">YouTube @AutoJukti</a>
+<a class="btn" href="https://m.me/atuojukt">Message on Messenger</a>
+<a class="btn" href="mailto:autojukti@gmail.com">autojukti@gmail.com</a></div></section>
+</main>
+<footer><div class="w"><span>AutoJukti · AI automation agency, Bangladesh</span>
+<a href="https://www.facebook.com/atuojukt">Facebook</a><a href="https://www.instagram.com/autojukti/">Instagram</a>
+<a href="https://www.linkedin.com/company/auto-jukti/">LinkedIn</a><a href="https://www.youtube.com/@AutoJukti">YouTube</a>
+<a href="https://x.com/Autojukti">X</a><a href="https://student.autojukti.com">Student Tools</a></div></footer>
+<script>
+const $=i=>document.getElementById(i);
+$('th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');r.dataset.theme=d=='dark'?'light':'dark'};
+const cv=$('c'),x=cv.getContext('2d'),P=[];for(let i=0;i<90;i++){const y=1-2*(i+.5)/90,r=Math.sqrt(1-y*y),a=i*2.4;P.push([r*Math.cos(a),y,r*Math.sin(a)])}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function draw(t){const w=cv.width=cv.clientWidth,h=cv.height=cv.clientHeight,R=Math.min(h*.42,w*.3),a=t/6000,cs=getComputedStyle(document.documentElement);
+const q=P.map(([px,py,pz])=>{const X=px*Math.cos(a)-pz*Math.sin(a),Z=px*Math.sin(a)+pz*Math.cos(a),s=2.6/(2.6-Z);return[w*(w<700?.75:.77)+X*R*s,h/2+py*R*s,s]});
+x.globalAlpha=w<700?.25:.6;x.strokeStyle=cs.getPropertyValue('--blue');x.fillStyle=cs.getPropertyValue('--cyan');
+q.forEach((p,i)=>{for(let j=i+1;j<q.length;j++){const n=q[j];if(Math.hypot(p[0]-n[0],p[1]-n[1])<R*.38){x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(n[0],n[1]);x.stroke()}}x.beginPath();x.arc(p[0],p[1],2*p[2],0,7);x.fill()});
+if(!still)requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

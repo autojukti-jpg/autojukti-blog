@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How We Built Student Tools: A Free Platform for Bangladeshi Students — AutoJukti</title>
+<meta name="description" content="What is inside Student Tools, the technology behind it and the thinking that guides it.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#090d1a;--fg:#eaf0ff;--mut:#97a3c4;--card:#121a30;--line:#25304f;--blue:#3d7bff;--cyan:#36d6e7;--vio:#9b7bff;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+.w{max-width:1100px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}header .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.logo{font:700 20px Sora,sans-serif;margin-right:auto}.logo b{color:var(--cyan)}
+nav{display:flex;gap:16px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a{color:var(--mut)}nav a:hover{color:var(--fg)}
+button,.btn{font:500 14px Inter,sans-serif;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 16px;cursor:pointer;display:inline-block}
+.pri{background:#2f66e8;border-color:#2f66e8;color:#fff}
+.hero{position:relative;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-block:72px}.hero h1{font-size:clamp(32px,6vw,58px);max-width:13em}.hero p{color:var(--mut);max-width:36em}
+section{margin-top:56px}.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feat{display:grid;gap:18px;grid-template-columns:1.7fr 1fr}.side{display:grid;gap:18px}
+@media(max-width:700px){.feat{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;transition:transform .25s;display:block}
+.card:hover{transform:perspective(700px) rotateX(3deg) translateY(-4px)}
+.cov{aspect-ratio:16/8;background:linear-gradient(135deg,#1c3b8f,#0e7f9a 60%,#5b3fb5)}
+.body{padding:14px}.body h3{font-size:16px;margin:4px 0}.big h3{font-size:24px}.meta{color:var(--mut);font-size:12px}
+.cat{color:var(--cyan);font-size:12px;font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chips span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--mut)}
+ol.rank{margin:0;padding:0;list-style:none}ol.rank li{display:flex;gap:16px;border-bottom:1px solid var(--line);padding:12px 0}ol.rank i{font:700 22px Sora;color:var(--cyan);font-style:normal}
+.news{text-align:center;padding:36px 16px}.news .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+footer{margin-top:56px;border-top:1px solid var(--line);color:var(--mut)}footer .w{padding-block:24px;display:flex;gap:16px;flex-wrap:wrap}
+.article{max-width:760px;margin:auto;padding-block:48px}.article h1{font-size:clamp(28px,5vw,44px);margin:10px 0}
+.article h2{margin:32px 0 10px}.article h3{margin:24px 0 8px}.article a{color:var(--cyan);text-decoration:underline}
+</style></head><body>
+<header><div class="w"><a class="logo" href="../index.html">Auto<b>Jukti</b></a>
+<nav><a href="../index.html#articles">Articles</a><a href="https://m.me/atuojukt">Contact</a></nav></div></header>
+<main class="w"><article class="article">
+<span class="cat">Tutorials</span>
+<h1>How We Built Student Tools: A Free Platform for Bangladeshi Students</h1>
+<p class="meta">Md Azizul Haq · 27 Dec 2026 · 3 min read</p>
+<p>Student Tools is our own project: a free platform for Bangladeshi students, available at <a href="https://student.autojukti.com">student.autojukti.com</a>. We build it and we run it. This article explains what is inside, what it is made with and the ideas behind it.</p>
+<h2>The idea</h2>
+<p>A student’s needs are often scattered. One website calculates CGPA. Another has a CV template. Scholarship notices are in a social media post, job circulars are somewhere else, and exam preparation material is in a folder someone shared.</p>
+<p>Student Tools brings these everyday needs into one place.</p>
+<h2>What is inside</h2>
+<ul><li>- <strong>CGPA/GPA calculator</strong> for working out results without doing the arithmetic by hand.</li><li>- <strong>CV maker</strong> so a student can prepare a clean CV.</li><li>- <strong>Scholarships</strong> in one section.</li><li>- <strong>Jobs</strong> for those looking for opportunities.</li><li>- <strong>Exam preparation</strong> to support study.</li><li>- <strong>Leaderboard</strong> to add some friendly motivation.</li><li>- <strong>Book shop</strong> for study books.</li></ul>
+<p>Each of these is a different kind of tool. A calculator needs quick input and a clear answer. A CV maker needs a longer form and a good result. A list of opportunities needs to be easy to scan. Treating them all the same way would make each one worse.</p>
+<h2>The technology</h2>
+<p>We use four main tools.</p>
+<p><strong>Next.js</strong> is a framework for building websites with React. It lets us create many pages that share the same design and load efficiently.</p>
+<p><strong>TypeScript</strong> adds types to JavaScript. In simple words, the code editor can warn us about many mistakes before a student ever sees them.</p>
+<p><strong>Tailwind CSS</strong> is used for styling. It helps keep spacing, colours and layouts consistent, and makes it easier to design for small screens.</p>
+<p><strong>Supabase</strong> provides backend services such as a database and authentication, so we can spend more effort on the features students use.</p>
+<h2>Design for the phone first</h2>
+<p>For many students, the phone is the main computer. That shapes decisions:</p>
+<ul><li>- Buttons must be large enough to tap comfortably.</li><li>- Forms should ask only for what is needed.</li><li>- Pages should not depend on a wide screen.</li><li>- Heavy images and unnecessary effects should be avoided, because not everyone has a fast phone or connection.</li></ul>
+<p>A useful habit for any project is to test on a narrow screen before admiring it on a large one.</p>
+<h2>Keeping it honest</h2>
+<p>A platform for students has a responsibility. Information about scholarships and jobs can affect real decisions, and dates and requirements can change. Students should always confirm important details with the official source before applying or paying anything.</p>
+<p>The same applies to calculators. Institutions can use different grading rules, so compare the result with your own institution’s system when it matters.</p>
+<h2>Lessons that apply to business too</h2>
+<p>You may not run a student platform, but the thinking carries over to any automation or website project.</p>
+<p><strong>Start with a real task.</strong> “Calculate my CGPA” is a clear job. “Have a nice website” is not.</p>
+<p><strong>Put related needs together.</strong> People prefer not to visit five places for one goal. A business can do the same by keeping enquiry, order details and follow-up connected.</p>
+<p><strong>Keep each step simple.</strong> If someone has to learn your system before using it, many will leave.</p>
+<p><strong>Keep working on it.</strong> Launch is the start. Content goes out of date, users find confusing parts and devices change. A project needs care after it goes online.</p>
+<h2>Try it</h2>
+<p>The best way to judge our work is to use it. Open <a href="https://student.autojukti.com">student.autojukti.com</a> on your phone and try a tool. If something is confusing or broken, tell us at autojukti@gmail.com. Honest feedback is how it gets better.</p>
+<p>And if your business has repeated work that takes too much of your day, send us a message. We will talk about what can be automated and what is better left to a person.</p>
+<p><a class="btn pri" href="https://m.me/atuojukt">Talk to AutoJukti on Messenger</a></p>
+</article></main>
+<footer><div class="w"><span>AutoJukti — Smart Automation for Smart Business!</span>
+<a href="../index.html">All articles</a><a href="https://autojukti.com">autojukti.com</a></div></footer>
+</body></html>
