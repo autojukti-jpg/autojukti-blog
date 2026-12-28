@@ -26,6 +26,9 @@ html[data-theme=light] nav a.active{border-color:#0b1220;background:rgba(11,18,3
 
 button,.btn{font:500 14px Inter,sans-serif;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 16px;cursor:pointer;display:inline-block}
 .pri{background:#2f66e8;border-color:#2f66e8;color:#fff}
+a.btn{text-decoration:none;color:var(--fg);font-weight:600}
+a.btn.pri{color:#fff;background:#2f66e8}
+a.btn:hover{filter:brightness(1.15)}
 .hero{position:relative;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
 .hero .w{position:relative;padding-block:72px}.hero h1{font-size:clamp(32px,6vw,58px);max-width:13em}.hero p{color:var(--mut);max-width:36em}
 section{margin-top:56px}.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
@@ -94,6 +97,16 @@ footer{margin-top:56px;border-top:1px solid var(--line);color:var(--mut)}footer 
 #notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 #notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
 
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
 .page-hero{padding-block:56px 8px}.page-hero h1{font-size:clamp(32px,6vw,52px)}.page-hero p{color:var(--mut);max-width:38em}
 label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
 input,select,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
@@ -105,11 +118,11 @@ input,select,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px
 <button id="th">Dark / Light</button></div></header>
 <main class="w">
 <div class="page-hero"><h1>AI Tools</h1>
-<p>Je tool gula amra nije use kori ba client-der jonno sajai. Prottekta official site-e jay — dam ar feature official page-ei check koro, amra banano dam boli na.</p></div>
+<p>Tools we use ourselves or recommend to clients. Each one links to its official site — check prices and features there; we never quote made-up prices.</p></div>
 <section><div class="g"><a class="card body" href="https://chatgpt.com" target="_blank" rel="noopener"><span class="cat">AI Assistant</span><h3>ChatGPT</h3><p class="meta">Assistant for writing, questions, coding help and everyday work.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://claude.ai" target="_blank" rel="noopener"><span class="cat">AI Assistant</span><h3>Claude</h3><p class="meta">Assistant for analysis, long documents and coding.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://gemini.google.com" target="_blank" rel="noopener"><span class="cat">AI Assistant</span><h3>Gemini</h3><p class="meta">Google's AI assistant, connected with Google services.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://grok.com" target="_blank" rel="noopener"><span class="cat">AI Assistant</span><h3>Grok</h3><p class="meta">xAI's assistant, known for fast answers and X integration.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://n8n.io" target="_blank" rel="noopener"><span class="cat">Automation</span><h3>n8n</h3><p class="meta">Workflow automation builder — connect apps, APIs and AI without heavy coding. Our free Bangla course teaches this.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://www.make.com" target="_blank" rel="noopener"><span class="cat">Automation</span><h3>Make</h3><p class="meta">Visual automation platform for connecting apps and services.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://zapier.com" target="_blank" rel="noopener"><span class="cat">Automation</span><h3>Zapier</h3><p class="meta">Connect thousands of apps with trigger-and-action automations.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://groq.com" target="_blank" rel="noopener"><span class="cat">AI API</span><h3>Groq</h3><p class="meta">Very fast AI model inference API, useful for chatbots that must reply instantly.</p><div class="meta">Official site ↗</div></a><a class="card body" href="https://openrouter.ai" target="_blank" rel="noopener"><span class="cat">AI API</span><h3>OpenRouter</h3><p class="meta">One API key to try many AI models from different providers.</p><div class="meta">Official site ↗</div></a></div></section>
-<section class="card news"><h2>Kon tool tomar business-er jonno thik?</h2>
-<p class="meta">Free consultation-e bolo tomar kajta ki — amra bole dibo konta lagbe, konta lagbe na.</p>
-<div class="row"><a class="btn pri" href="https://m.me/atuojukt">Messenger-e jiggasa koro</a></div></section>
+<section class="card news"><h2>Which tool is right for your business?</h2>
+<p class="meta">Tell us about your work in a free consultation — we will tell you what you need and what you do not.</p>
+<div class="row"><a class="btn pri" href="https://m.me/atuojukt">Ask on Messenger</a></div></section>
 </main>
 <footer><div class="w"><span>AutoJukti · AI automation agency, Bangladesh</span>
 <a href="index.html">Home</a><a href="articles.html">Articles</a><a href="feed.html">Feed</a><a href="tools.html">AI Tools</a>
