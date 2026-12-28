@@ -4,6 +4,12 @@
 <link>https://autojukti-jpg.github.io/autojukti-blog/feed.html</link>
 <description>Trending AI and tech news plus automation articles from AutoJukti, Bangladesh. Updated daily.</description>
 <language>en</language>
+<item><title>AI-Assisted Hackers Hit More Than 50 Chinese Payment Firms, Caixin Reports</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/ai-hackers-chinese-payment-firms.html</link>
+<guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/ai-hackers-chinese-payment-firms.html</guid><description>Hackers using AI tools breached bank links at more than 50 Chinese payment firms, Caixin reported. How much AI actually helped is not yet proven.</description>
+<category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>China&#x27;s First Standalone AI Law Reaches Lawmakers for a First Reading</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/china-draft-ai-law-first-reading.html</link>
+<guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/china-draft-ai-law-first-reading.html</guid><description>China&#x27;s draft Artificial Intelligence Law, with 81 articles, went to the National People&#x27;s Congress Standing Committee on 28 December. It is a proposal, not law yet.</description>
+<category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Claude Opus 5.6 and Sonnet 5.6 Arrive at the Same Price as Before</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/claude-opus-sonnet-5-6.html</link>
 <guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/claude-opus-sonnet-5-6.html</guid><description>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December, keeping API prices flat and making Sonnet the free-plan default.</description>
 <category>AI Models</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -22,6 +28,12 @@
 <item><title>Two Leaders, Two Futures: Hinton&#x27;s Warning and Nadella&#x27;s Golden Age</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/hinton-nadella-two-futures-ai.html</link>
 <guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/hinton-nadella-two-futures-ai.html</guid><description>Geoffrey Hinton warned of a very bleak future if AI is not controlled, while Satya Nadella asked whether the AI golden age will actually help people living now.</description>
 <category>AI Opinion</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Intruder Got Into Mistral&#x27;s Vibe Sandboxes — Code and Keys May Have Leaked</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/mistral-vibe-sandbox-breach.html</link>
+<guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/mistral-vibe-sandbox-breach.html</guid><description>Mistral told affected customers an intruder accessed a limited number of Vibe cloud sandboxes created on 3 and 4 November. What was copied is still unknown.</description>
+<category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Nvidia&#x27;s AI Chips Now Use 6–9% of the World&#x27;s EUV Capacity, Epoch AI Estimates</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/nvidia-euv-capacity-epoch-ai.html</link>
+<guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/nvidia-euv-capacity-epoch-ai.html</guid><description>Epoch AI estimates Nvidia&#x27;s AI chips used 6 to 9 percent of global EUV lithography capacity in 2026, up from about 1 percent in 2023, mostly for memory.</description>
+<category>Chips</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>OpenAI Claims a Proof of a Famous Maths Problem — Nobody Has Checked It Yet</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/openai-bsd-conjecture-proof-claim.html</link>
 <guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/openai-bsd-conjecture-proof-claim.html</guid><description>OpenAI posted manuscripts claiming a full proof of the Birch and Swinnerton-Dyer conjecture. The claim is not peer reviewed and no outside check has been reported.</description>
 <category>AI Research</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -31,6 +43,9 @@
 <item><title>SK Hynix Starts Early Mass Production of HBM4E AI Memory</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/sk-hynix-hbm4e-mass-production.html</link>
 <guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/sk-hynix-hbm4e-mass-production.html</guid><description>SK Hynix began mass producing its next-generation HBM4E memory on 27 December, ahead of schedule, with 32GB stacks for AI accelerators.</description>
 <category>Chips</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>South Korea: Businesses Stay Responsible When AI Agents Handle Personal Data</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/south-korea-ai-agent-privacy-guide.html</link>
+<guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/south-korea-ai-agent-privacy-guide.html</guid><description>South Korea&#x27;s privacy regulator published guidance on 28 December saying companies, not users, carry responsibility when AI agents process personal data.</description>
+<category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>US AI Chip Export Law Takes Effect on 1 January 2027</title><link>https://autojukti-jpg.github.io/autojukti-blog/articles/us-ai-chip-export-law-january-2027.html</link>
 <guid isPermaLink="true">https://autojukti-jpg.github.io/autojukti-blog/articles/us-ai-chip-export-law-january-2027.html</guid><description>A new US law tightening exports of advanced AI chips becomes law on 1 January 2027, even though President Trump refused to sign it.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
