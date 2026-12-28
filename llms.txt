@@ -1,0 +1,39 @@
+# AutoJukti Blog
+
+> Trending AI and tech news, automation articles, AI tools and tutorials from AutoJukti, an AI automation agency in Bangladesh. News articles are written in our own words with the original source named and linked. Updated daily.
+
+## Pages
+- [Home](https://blog.autojukti.com/): Latest trending tech news and automation articles
+- [Articles](https://blog.autojukti.com/articles.html): All articles
+- [Feed](https://blog.autojukti.com/feed.html): News feed, newest first (RSS: https://blog.autojukti.com/feed.xml)
+- [AI Tools](https://blog.autojukti.com/tools.html): AI tools worth knowing
+- [Tutorials](https://blog.autojukti.com/tutorials.html): Free Bangla n8n course and automation guides
+- [Services](https://blog.autojukti.com/services.html): Lead gen, Facebook, Messenger, website and email automation
+- [About](https://blog.autojukti.com/about.html): About AutoJukti and the team
+- [Contact](https://blog.autojukti.com/contact.html): Contact AutoJukti
+
+## Latest articles
+- [AI-Assisted Hackers Hit More Than 50 Chinese Payment Firms, Caixin Reports](https://blog.autojukti.com/articles/ai-hackers-chinese-payment-firms.html): Hackers using AI tools breached bank links at more than 50 Chinese payment firms, Caixin reported. How much AI actually helped is not yet proven.
+- [China's First Standalone AI Law Reaches Lawmakers for a First Reading](https://blog.autojukti.com/articles/china-draft-ai-law-first-reading.html): China's draft Artificial Intelligence Law, with 81 articles, went to the National People's Congress Standing Committee on 28 December. It is a proposal, not law yet.
+- [Claude Opus 5.6 and Sonnet 5.6 Arrive at the Same Price as Before](https://blog.autojukti.com/articles/claude-opus-sonnet-5-6.html): Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December, keeping API prices flat and making Sonnet the free-plan default.
+- [Google Adds Safeguards So Gemini Cannot Help Break Encryption](https://blog.autojukti.com/articles/gemini-carbon-neon-cryptanalysis-safeguards.html): Google DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to stop the models being used against widely used encryption.
+- [Gemini Helium: Google's Fast, Cheaper Model for Everyday Work](https://blog.autojukti.com/articles/gemini-helium-fast-cheap-model.html): Google introduced Gemini Helium on 18 December, a fast model for high-volume work priced at $1.50 per million input tokens.
+- [GPT-Live-1.2: ChatGPT's Voice Can Now See Through Your Camera](https://blog.autojukti.com/articles/gpt-live-1-2-voice-that-can-see.html): OpenAI released GPT-Live-1.2 on 18 December, a voice model that listens, speaks and watches live video or your phone screen at the same time.
+- [Grok Bot Can Now Use Grok Build — but Grok 4.8 Is Still Not Public](https://blog.autojukti.com/articles/grok-bot-grok-build-grok-4-8.html): Elon Musk says Grok Bot can use the Grok Build coding agent. Separately, Grok 4.8 has still not had a public release, despite months of claims.
+- [Two Leaders, Two Futures: Hinton's Warning and Nadella's Golden Age](https://blog.autojukti.com/articles/hinton-nadella-two-futures-ai.html): Geoffrey Hinton warned of a very bleak future if AI is not controlled, while Satya Nadella asked whether the AI golden age will actually help people living now.
+- [Intruder Got Into Mistral's Vibe Sandboxes — Code and Keys May Have Leaked](https://blog.autojukti.com/articles/mistral-vibe-sandbox-breach.html): Mistral told affected customers an intruder accessed a limited number of Vibe cloud sandboxes created on 3 and 4 November. What was copied is still unknown.
+- [Nvidia's AI Chips Now Use 6–9% of the World's EUV Capacity, Epoch AI Estimates](https://blog.autojukti.com/articles/nvidia-euv-capacity-epoch-ai.html): Epoch AI estimates Nvidia's AI chips used 6 to 9 percent of global EUV lithography capacity in 2026, up from about 1 percent in 2023, mostly for memory.
+- [OpenAI Claims a Proof of a Famous Maths Problem — Nobody Has Checked It Yet](https://blog.autojukti.com/articles/openai-bsd-conjecture-proof-claim.html): OpenAI posted manuscripts claiming a full proof of the Birch and Swinnerton-Dyer conjecture. The claim is not peer reviewed and no outside check has been reported.
+- [Record 228 New AI Models Released in One Quarter, SemiAnalysis Counts](https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html): SemiAnalysis counted 228 AI model releases in Q4 2026, about three a day, with most coming from outside the four biggest labs.
+- [SK Hynix Starts Early Mass Production of HBM4E AI Memory](https://blog.autojukti.com/articles/sk-hynix-hbm4e-mass-production.html): SK Hynix began mass producing its next-generation HBM4E memory on 27 December, ahead of schedule, with 32GB stacks for AI accelerators.
+- [South Korea: Businesses Stay Responsible When AI Agents Handle Personal Data](https://blog.autojukti.com/articles/south-korea-ai-agent-privacy-guide.html): South Korea's privacy regulator published guidance on 28 December saying companies, not users, carry responsibility when AI agents process personal data.
+- [US AI Chip Export Law Takes Effect on 1 January 2027](https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html): A new US law tightening exports of advanced AI chips becomes law on 1 January 2027, even though President Trump refused to sign it.
+- [Facebook Comment to DM: How Keyword Automation Captures Leads](https://blog.autojukti.com/articles/facebook-comment-to-dm.html): How a comment with a keyword can start a Messenger chat and turn interest into a saved lead.
+- [5 Email Sequences Every Small Business Should Automate](https://blog.autojukti.com/articles/five-email-sequences.html): Welcome, follow-up, reminder, after-purchase and check-in emails, with what to write in each.
+- [How We Built Student Tools: A Free Platform for Bangladeshi Students](https://blog.autojukti.com/articles/how-we-built-student-tools.html): What is inside Student Tools, the technology behind it and the thinking that guides it.
+- [Messenger Automation vs Hiring a Night-Shift Employee](https://blog.autojukti.com/articles/messenger-automation-vs-night-shift.html): A fair comparison of automation and a night-shift person, including when you should hire instead.
+- [What Is AI Automation? A Simple Guide for Bangladeshi Businesses](https://blog.autojukti.com/articles/what-is-ai-automation.html): AI automation in plain English: what it can do, what it cannot, and how to choose your first task.
+- [Why Your Business Loses Leads at Night (and How to Fix It)](https://blog.autojukti.com/articles/why-you-lose-leads-at-night.html): Customers message after work. Here is why night-time enquiries slip away and practical ways to stop it.
+
+## About AutoJukti
+AutoJukti is an AI automation agency in Bangladesh. Services: lead gen automation, Facebook automation, Messenger automation, website automation system, email automation. Tagline: AutoJukti — Smart Automation for Smart Business! Contact: autojukti@gmail.com, Messenger m.me/atuojukt, website https://autojukti.com
