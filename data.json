@@ -152,5 +152,15 @@
       "url": "https://www.youtube.com/watch?v=J40htIsoWUs"
     }
   ],
-  "pricing": "No fixed public prices. Free consultation first, then an honest quote scoped to the business."
+  "pricing": "No fixed public prices. Free consultation first, then an honest quote scoped to the business.",
+  "supabase": {
+    "project": "autojukti-blog",
+    "ref": "tmvtvnkdanitenlstlcd",
+    "url": "https://tmvtvnkdanitenlstlcd.supabase.co",
+    "tables": [
+      "blog_articles",
+      "blog_subscribers"
+    ]
+  },
+  "admin": "admin.html (magic-link login, autojukti@gmail.com)"
 }

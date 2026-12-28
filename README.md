@@ -33,3 +33,19 @@ consultation first, then an honest quote.
 Md Shahriar Hossain Emon (Co-founder & CEO), Md Azizul Haq (Co-founder & CTO),
 Piyas Roy (Co-founder & CMO), Md Mridul Ahamed (Co-founder & COO),
 Md Jahidul Islam (Co-founder & CFO).
+
+## Supabase backend + Admin (28 Dec 2026)
+
+- Supabase project: `autojukti-blog` (ref `tmvtvnkdanitenlstlcd`, Singapore, Free)
+- Tables: `blog_articles` (slug, title, description, category, author, body_md,
+  image_url, source, status draft/published, featured, published_at) and
+  `blog_subscribers` (email, source). RLS: public reads published articles and
+  can subscribe; only the admin email (autojukti@gmail.com, magic-link login)
+  can manage articles and read subscribers.
+- Admin dashboard: `admin.html` — login link by email, write/edit/publish/
+  delete articles, see notification subscribers.
+- Homepage and `article.html` read live from Supabase, with the 16 seeded
+  articles embedded as fallback. Notification banner: visitors can accept
+  browser notifications and/or leave an email, saved to `blog_subscribers`.
+- 10 trending tech news articles (28 Dec 2026) with cover images in
+  `images/`, sources in `content/news/`.

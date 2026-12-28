@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AutoJukti Blog — Admin Dashboard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#090d1a;--fg:#eaf0ff;--mut:#97a3c4;--card:#121a30;--line:#25304f;--blue:#3d7bff;--cyan:#36d6e7;--vio:#9b7bff;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+.w{max-width:1100px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}header .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.logo{font:700 20px Sora,sans-serif;margin-right:auto}.logo b{color:var(--cyan)}
+nav{display:flex;gap:16px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a{color:var(--mut)}nav a:hover{color:var(--fg)}
+button,.btn{font:500 14px Inter,sans-serif;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 16px;cursor:pointer;display:inline-block}
+.pri{background:#2f66e8;border-color:#2f66e8;color:#fff}
+.hero{position:relative;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-block:72px}.hero h1{font-size:clamp(32px,6vw,58px);max-width:13em}.hero p{color:var(--mut);max-width:36em}
+section{margin-top:56px}.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feat{display:grid;gap:18px;grid-template-columns:1.7fr 1fr}.side{display:grid;gap:18px}
+@media(max-width:700px){.feat{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;transition:transform .25s;display:block}
+.card:hover{transform:perspective(700px) rotateX(3deg) translateY(-4px)}
+.cov{aspect-ratio:16/8;background:linear-gradient(135deg,#1c3b8f,#0e7f9a 60%,#5b3fb5)}
+.body{padding:14px}.body h3{font-size:16px;margin:4px 0}.big h3{font-size:24px}.meta{color:var(--mut);font-size:12px}
+.cat{color:var(--cyan);font-size:12px;font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chips span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--mut)}
+ol.rank{margin:0;padding:0;list-style:none}ol.rank li{display:flex;gap:16px;border-bottom:1px solid var(--line);padding:12px 0}ol.rank i{font:700 22px Sora;color:var(--cyan);font-style:normal}
+.news{text-align:center;padding:36px 16px}.news .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+footer{margin-top:56px;border-top:1px solid var(--line);color:var(--mut)}footer .w{padding-block:24px;display:flex;gap:16px;flex-wrap:wrap}
+.article{max-width:760px;margin:auto;padding-block:48px}.article h1{font-size:clamp(28px,5vw,44px);margin:10px 0}
+.article h2{margin:32px 0 10px}.article h3{margin:24px 0 8px}.article a{color:var(--cyan);text-decoration:underline}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.wrap{max-width:980px;margin:auto;padding:28px 16px 70px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+input,select,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+textarea{min-height:260px;line-height:1.55}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.badge{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:2px 9px}
+.pub{color:var(--cyan)}.draft{color:var(--vio)}
+#msg{margin-top:12px}</style></head><body>
+<header><div class="w"><a class="logo" href="index.html">Auto<b>Jukti</b> Admin</a>
+<nav><a href="index.html">Blog dekho</a></nav></div></header>
+<main class="wrap">
+<h1>Admin Dashboard</h1>
+<p class="meta">Article likho, draft rakho, publish koro. Data Supabase-e save hoy, publish korlei blog-e live.</p>
+
+<div class="panel" id="login-panel">
+<h2>Login</h2>
+<p class="meta">Admin email-e ekta login link jabe (password lagbe na). Link-e click korlei dashboard khulbe.</p>
+<label>Admin email</label>
+<input id="login-email" type="email" value="autojukti@gmail.com">
+<div class="row"><button class="btn pri" id="login-btn">Login link pathao</button></div>
+<p class="meta" id="login-msg"></p></div>
+
+<div id="dash" style="display:none">
+<div class="panel"><div class="row" style="justify-content:space-between;align-items:center;margin:0">
+<span class="meta" id="who"></span>
+<span><button class="btn" id="new-btn">+ Notun article</button>
+<button class="btn" id="logout-btn">Logout</button></span></div>
+<p class="meta" id="stats"></p></div>
+
+<div class="panel"><h2>Sob article</h2><div id="list"><p class="meta">Loading…</p></div></div>
+
+<div class="panel" id="editor" style="display:none"><h2 id="editor-title">Article</h2>
+<input type="hidden" id="f-id">
+<label>Title *</label><input id="f-title" placeholder="Article-er title">
+<label>Slug (link-er naam) *</label><input id="f-slug" placeholder="amar-article-slug">
+<label>Description (card-e dekhabe)</label><input id="f-desc">
+<label>Category</label>
+<select id="f-cat"><option>AI News</option><option>AI Models</option><option>AI Tools</option><option>AI Policy</option>
+<option>AI Safety</option><option>AI Research</option><option>AI Opinion</option><option>Chips</option>
+<option>AI Automation</option><option>Business Tips</option><option>Facebook &amp; Messenger</option>
+<option>Lead Generation</option><option>Tutorials</option></select>
+<label>Author</label><input id="f-author" value="AutoJukti Team">
+<label>Cover photo URL (images/... ba https://...)</label><input id="f-image" placeholder="images/my-cover.png">
+<label>Source name (news hole)</label><input id="f-sname">
+<label>Source URL</label><input id="f-surl">
+<label>Article body (Markdown: ## heading, **bold**, - list, [link](https://...))</label>
+<textarea id="f-body" placeholder="Ekhane article likho..."></textarea>
+<div class="row">
+<button class="btn pri" id="publish-btn">Publish koro 🚀</button>
+<button class="btn" id="draft-btn">Draft save</button>
+<button class="btn" id="delete-btn" style="color:#ff8a8a">Delete</button>
+</div><p class="meta" id="msg"></p></div>
+
+<div class="panel"><h2>Notification subscriber</h2><div id="subs"><p class="meta">Loading…</p></div></div>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPA_URL="https://tmvtvnkdanitenlstlcd.supabase.co", SUPA_KEY="sb_publishable_elf4VGyZxcvemIDdghrwHA_69al2cr4";
+const $=i=>document.getElementById(i);
+function esc(s){return (s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+let sb=null;
+try{ sb=window.supabase.createClient(SUPA_URL,SUPA_KEY); }catch(e){}
+if(!sb||!SUPA_URL.startsWith('https://')) $('login-msg').textContent='Supabase config bosano hoyni ekhono.';
+$('login-btn').onclick=async()=>{
+const email=$('login-email').value.trim();
+$('login-msg').textContent='Link pathachhi…';
+const {error}=await sb.auth.signInWithOtp({email:email,options:{emailRedirectTo:location.origin+location.pathname}});
+$('login-msg').textContent=error?('Error: '+error.message):'✅ Login link email-e geche. Gmail khule link-e click koro.';
+};
+$('logout-btn').onclick=async()=>{await sb.auth.signOut();location.reload()};
+async function refresh(){
+const {data:{session}}=await sb.auth.getSession();
+if(!session){ $('login-panel').style.display='block'; $('dash').style.display='none'; return; }
+$('login-panel').style.display='none'; $('dash').style.display='block';
+$('who').textContent='Login: '+session.user.email;
+loadArticles(); loadSubs();
+}
+async function loadArticles(){
+const {data,error}=await sb.from('blog_articles').select('id,slug,title,category,status,published_at,created_at').order('created_at',{ascending:false});
+if(error){$('list').innerHTML='<p class="meta">Error: '+esc(error.message)+'</p>';return}
+$('stats').textContent='Mot '+data.length+' article · '+data.filter(a=>a.status==='published').length+' published · '+data.filter(a=>a.status==='draft').length+' draft';
+$('list').innerHTML='<table><tr><th>Title</th><th>Category</th><th>Status</th><th></th></tr>'+data.map(a=>
+'<tr><td>'+esc(a.title)+'<div class="meta">'+esc(a.slug)+'</div></td><td>'+esc(a.category)+'</td>'
++'<td><span class="badge '+(a.status==='published'?'pub':'draft')+'">'+a.status+'</span></td>'
++'<td><button class="btn" onclick="editArticle(\''+a.id+'\')">Edit</button> '
++(a.status==='published'?'<a class="btn" target="_blank" href="article.html?slug='+encodeURIComponent(a.slug)+'">View</a>':'')
++'</td></tr>').join('')+'</table>';
+}
+async function loadSubs(){
+const {data,error}=await sb.from('blog_subscribers').select('email,source,created_at').order('created_at',{ascending:false});
+if(error){$('subs').innerHTML='<p class="meta">Error: '+esc(error.message)+'</p>';return}
+$('subs').innerHTML='<p class="meta">Mot '+data.length+' jon notification accept koreche.</p>'
++(data.length?'<table><tr><th>Email</th><th>Kotha theke</th><th>Kobe</th></tr>'+data.map(s=>'<tr><td>'+esc(s.email)+'</td><td>'+esc(s.source)+'</td><td>'+new Date(s.created_at).toLocaleDateString('en-GB')+'</td></tr>').join('')+'</table>':'');
+}
+window.editArticle=async(id)=>{
+const {data,error}=await sb.from('blog_articles').select('*').eq('id',id).single();
+if(error){alert(error.message);return}
+$('f-id').value=data.id;$('f-title').value=data.title;$('f-slug').value=data.slug;
+$('f-desc').value=data.description||'';$('f-cat').value=data.category;$('f-author').value=data.author||'AutoJukti Team';
+$('f-image').value=data.image_url||'';$('f-sname').value=data.source_name||'';$('f-surl').value=data.source_url||'';
+$('f-body').value=data.body_md||'';
+$('editor-title').textContent='Edit: '+data.title;
+$('editor').style.display='block';$('editor').scrollIntoView({behavior:'smooth'});
+};
+$('new-btn').onclick=()=>{
+['f-id','f-title','f-slug','f-desc','f-image','f-sname','f-surl','f-body'].forEach(i=>$(i).value='');
+$('f-author').value='AutoJukti Team';$('editor-title').textContent='Notun article';
+$('editor').style.display='block';$('editor').scrollIntoView({behavior:'smooth'});
+};
+$('f-title').addEventListener('input',()=>{
+if(!$('f-id').value) $('f-slug').value=$('f-title').value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+});
+async function save(status){
+const row={title:$('f-title').value.trim(),slug:$('f-slug').value.trim(),description:$('f-desc').value.trim(),
+category:$('f-cat').value,author:$('f-author').value.trim()||'AutoJukti Team',image_url:$('f-image').value.trim(),
+source_name:$('f-sname').value.trim(),source_url:$('f-surl').value.trim(),body_md:$('f-body').value,
+status:status,updated_at:new Date().toISOString()};
+if(!row.title||!row.slug){$('msg').textContent='Title ar slug lagbei.';return}
+if(status==='published') row.published_at=new Date().toISOString();
+$('msg').textContent='Save hocche…';
+let res;
+if($('f-id').value) res=await sb.from('blog_articles').update(row).eq('id',$('f-id').value);
+else res=await sb.from('blog_articles').insert(row);
+if(res.error){$('msg').textContent='Error: '+res.error.message;return}
+$('msg').textContent=status==='published'?'✅ Published! Blog-e live hoye geche. Subscriber-der notification pathanor list-e notun article jog holo.':'✅ Draft save hoyeche.';
+loadArticles();
+}
+$('publish-btn').onclick=()=>save('published');
+$('draft-btn').onclick=()=>save('draft');
+$('delete-btn').onclick=async()=>{
+if(!$('f-id').value){$('msg').textContent='Eta notun article, delete korar kichu nai.';return}
+if(!confirm('Sotti delete korba? Article-ta chole jabe.')) return;
+const {error}=await sb.from('blog_articles').delete().eq('id',$('f-id').value);
+$('msg').textContent=error?('Error: '+error.message):'Delete hoyeche.';
+$('editor').style.display='none';loadArticles();
+};
+if(sb){ sb.auth.onAuthStateChange(()=>refresh()); refresh(); }
+</script></body></html>
