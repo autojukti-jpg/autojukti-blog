@@ -7,12 +7,21 @@
 <item><title>AI-Assisted Hackers Hit More Than 50 Chinese Payment Firms, Caixin Reports</title><link>https://blog.autojukti.com/articles/ai-hackers-chinese-payment-firms.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/ai-hackers-chinese-payment-firms.html</guid><description>Hackers using AI tools breached bank links at more than 50 Chinese payment firms, Caixin reported. How much AI actually helped is not yet proven.</description>
 <category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Anthropic Switches Off Hidden Claude Desktop Device Check</title><link>https://blog.autojukti.com/articles/anthropic-claude-desktop-umber-finch-check-off.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/anthropic-claude-desktop-umber-finch-check-off.html</guid><description>Anthropic disabled an experimental device inspection module in Claude Desktop after a researcher found extensive system checks. The company says it did not read chats.</description>
+<category>AI Safety</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>AWS Now Runs OpenAI Codex Agents Inside Bedrock</title><link>https://blog.autojukti.com/articles/aws-bedrock-managed-agents-openai-preview.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/aws-bedrock-managed-agents-openai-preview.html</guid><description>Amazon Bedrock Managed Agents for OpenAI is in preview: AWS runs the Codex agent loop and session state, while commands and tools stay on compute you control.</description>
+<category>AI Tools</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>China&#x27;s First Standalone AI Law Reaches Lawmakers for a First Reading</title><link>https://blog.autojukti.com/articles/china-draft-ai-law-first-reading.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/china-draft-ai-law-first-reading.html</guid><description>China&#x27;s draft Artificial Intelligence Law, with 81 articles, went to the National People&#x27;s Congress Standing Committee on 28 December. It is a proposal, not law yet.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Claude Opus 5.6 and Sonnet 5.6 Arrive at the Same Price as Before</title><link>https://blog.autojukti.com/articles/claude-opus-sonnet-5-6.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/claude-opus-sonnet-5-6.html</guid><description>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December, keeping API prices flat and making Sonnet the free-plan default.</description>
 <category>AI Models</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Codex Cloud Can Now Preview iPhone and iPad Apps Live</title><link>https://blog.autojukti.com/articles/codex-cloud-iphone-ipad-live-previews.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/codex-cloud-iphone-ipad-live-previews.html</guid><description>OpenAI added live iPhone and iPad app previews to Codex Cloud. You can describe an app, try it beside the chat, and ask for changes without a Mac — but installing still needs Xcode.</description>
+<category>AI Tools</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Google Adds Safeguards So Gemini Cannot Help Break Encryption</title><link>https://blog.autojukti.com/articles/gemini-carbon-neon-cryptanalysis-safeguards.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/gemini-carbon-neon-cryptanalysis-safeguards.html</guid><description>Google DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to stop the models being used against widely used encryption.</description>
 <category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -40,6 +49,12 @@
 <item><title>Record 228 New AI Models Released in One Quarter, SemiAnalysis Counts</title><link>https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</guid><description>SemiAnalysis counted 228 AI model releases in Q4 2026, about three a day, with most coming from outside the four biggest labs.</description>
 <category>AI News</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Sand.ai Releases MAGI-2 Video Model Weights — With Strict Limits</title><link>https://blog.autojukti.com/articles/sand-ai-magi-2-open-weights-video-audio.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/sand-ai-magi-2-open-weights-video-audio.html</guid><description>MAGI-2 is a 482B-parameter model that generates video and sound together. The weights are downloadable, but commercial use needs a separate written licence.</description>
+<category>AI Models</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Singapore Charges Megaspeed Over Alleged Transfer of 576 Nvidia Servers</title><link>https://blog.autojukti.com/articles/singapore-megaspeed-charged-nvidia-servers.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/singapore-megaspeed-charged-nvidia-servers.html</guid><description>Singapore police charged Megaspeed International over an alleged conspiracy to transfer 576 servers containing Nvidia chips. The charges are allegations, not yet tested in court.</description>
+<category>Chips</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>SK Hynix Starts Early Mass Production of HBM4E AI Memory</title><link>https://blog.autojukti.com/articles/sk-hynix-hbm4e-mass-production.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/sk-hynix-hbm4e-mass-production.html</guid><description>SK Hynix began mass producing its next-generation HBM4E memory on 27 December, ahead of schedule, with 32GB stacks for AI accelerators.</description>
 <category>Chips</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
