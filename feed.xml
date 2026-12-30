@@ -28,6 +28,9 @@
 <item><title>Gemini Helium: Google&#x27;s Fast, Cheaper Model for Everyday Work</title><link>https://blog.autojukti.com/articles/gemini-helium-fast-cheap-model.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/gemini-helium-fast-cheap-model.html</guid><description>Google introduced Gemini Helium on 18 December, a fast model for high-volume work priced at $1.50 per million input tokens.</description>
 <category>AI Models</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Attacker Copied Gemini Model Code in a Christmas Hack, Google Says</title><link>https://blog.autojukti.com/articles/google-gemini-code-stolen-christmas-hack.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/google-gemini-code-stolen-christmas-hack.html</guid><description>Google disclosed on 29 December that an attacker broke into a standalone cloud testing environment on 24 and 25 December and copied code from Gemini 4 Hydrogen and Carbon.</description>
+<category>AI Safety</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>GPT-Live-1.2: ChatGPT&#x27;s Voice Can Now See Through Your Camera</title><link>https://blog.autojukti.com/articles/gpt-live-1-2-voice-that-can-see.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/gpt-live-1-2-voice-that-can-see.html</guid><description>OpenAI released GPT-Live-1.2 on 18 December, a voice model that listens, speaks and watches live video or your phone screen at the same time.</description>
 <category>AI Models</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -46,9 +49,15 @@
 <item><title>OpenAI Claims a Proof of a Famous Maths Problem — Nobody Has Checked It Yet</title><link>https://blog.autojukti.com/articles/openai-bsd-conjecture-proof-claim.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/openai-bsd-conjecture-proof-claim.html</guid><description>OpenAI posted manuscripts claiming a full proof of the Birch and Swinnerton-Dyer conjecture. The claim is not peer reviewed and no outside check has been reported.</description>
 <category>AI Research</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>OpenAI May Sell Its Own AI Chips and Let Ads Pay for Free ChatGPT</title><link>https://blog.autojukti.com/articles/openai-chip-sales-ads-free-chatgpt-2027.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/openai-chip-sales-ads-free-chatgpt-2027.html</guid><description>The Financial Times reports OpenAI is considering selling its Jalapeño AI chip to other companies in 2027 and expects advertising to cover the cost of free ChatGPT users.</description>
+<category>Chips</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Record 228 New AI Models Released in One Quarter, SemiAnalysis Counts</title><link>https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</guid><description>SemiAnalysis counted 228 AI model releases in Q4 2026, about three a day, with most coming from outside the four biggest labs.</description>
 <category>AI News</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Ant Group&#x27;s Robbyant Raises 6 Billion Yuan to Build Robot Brains</title><link>https://blog.autojukti.com/articles/robbyant-ant-group-robot-ai-funding.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/robbyant-ant-group-robot-ai-funding.html</guid><description>Robbyant, the embodied-AI company founded by Ant Group in December 2024, announced a 6 billion yuan Series A round on 29 December backed by more than 20 investors.</description>
+<category>AI News</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Sand.ai Releases MAGI-2 Video Model Weights — With Strict Limits</title><link>https://blog.autojukti.com/articles/sand-ai-magi-2-open-weights-video-audio.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/sand-ai-magi-2-open-weights-video-audio.html</guid><description>MAGI-2 is a 482B-parameter model that generates video and sound together. The weights are downloadable, but commercial use needs a separate written licence.</description>
 <category>AI Models</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -58,9 +67,15 @@
 <item><title>SK Hynix Starts Early Mass Production of HBM4E AI Memory</title><link>https://blog.autojukti.com/articles/sk-hynix-hbm4e-mass-production.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/sk-hynix-hbm4e-mass-production.html</guid><description>SK Hynix began mass producing its next-generation HBM4E memory on 27 December, ahead of schedule, with 32GB stacks for AI accelerators.</description>
 <category>Chips</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>PlayStation Players Told Late: Your Data May Train Sony&#x27;s AI</title><link>https://blog.autojukti.com/articles/sony-playstation-ai-training-player-data.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/sony-playstation-ai-training-player-data.html</guid><description>Sony&#x27;s updated PlayStation privacy policy, in effect since 29 September 2026, allows personal information to be used to develop and train AI models — players were emailed about it only in late December.</description>
+<category>AI Policy</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>South Korea: Businesses Stay Responsible When AI Agents Handle Personal Data</title><link>https://blog.autojukti.com/articles/south-korea-ai-agent-privacy-guide.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/south-korea-ai-agent-privacy-guide.html</guid><description>South Korea&#x27;s privacy regulator published guidance on 28 December saying companies, not users, carry responsibility when AI agents process personal data.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Telegram&#x27;s TinyASR Turns Speech to Text Offline in 75 Languages</title><link>https://blog.autojukti.com/articles/telegram-tinyasr-offline-speech-75-languages.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/telegram-tinyasr-offline-speech-75-languages.html</guid><description>Telegram Messenger published TinyASR, an offline speech recognition library with small models of about 30 to 38 MiB per language pack covering 75 languages, now under the Apache 2.0 licence.</description>
+<category>AI Tools</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>US AI Chip Export Law Takes Effect on 1 January 2027</title><link>https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html</guid><description>A new US law tightening exports of advanced AI chips becomes law on 1 January 2027, even though President Trump refused to sign it.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
