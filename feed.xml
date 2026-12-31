@@ -7,9 +7,15 @@
 <item><title>AI-Assisted Hackers Hit More Than 50 Chinese Payment Firms, Caixin Reports</title><link>https://blog.autojukti.com/articles/ai-hackers-chinese-payment-firms.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/ai-hackers-chinese-payment-firms.html</guid><description>Hackers using AI tools breached bank links at more than 50 Chinese payment firms, Caixin reported. How much AI actually helped is not yet proven.</description>
 <category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Alibaba Ships Qwen-Image-3.5 and Qwen-Audio-4 in One Day</title><link>https://blog.autojukti.com/articles/alibaba-qwen-image-audio-models.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/alibaba-qwen-image-audio-models.html</guid><description>Alibaba released an image model it says stays consistent through more than 100 edits, plus a three-model voice family, on 30 December. Both are hosted only.</description>
+<category>AI Models</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Anthropic Switches Off Hidden Claude Desktop Device Check</title><link>https://blog.autojukti.com/articles/anthropic-claude-desktop-umber-finch-check-off.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/anthropic-claude-desktop-umber-finch-check-off.html</guid><description>Anthropic disabled an experimental device inspection module in Claude Desktop after a researcher found extensive system checks. The company says it did not read chats.</description>
 <category>AI Safety</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Anthropic Foiled Hacking Attempts Like the Google Breach, Source Says</title><link>https://blog.autojukti.com/articles/anthropic-foiled-hacking-attempts.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/anthropic-foiled-hacking-attempts.html</guid><description>Anthropic detected and blocked attempts similar to those disclosed by Google, with no indication anything was stolen, a source told Reuters on 30 December.</description>
+<category>AI Safety</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>AWS Now Runs OpenAI Codex Agents Inside Bedrock</title><link>https://blog.autojukti.com/articles/aws-bedrock-managed-agents-openai-preview.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/aws-bedrock-managed-agents-openai-preview.html</guid><description>Amazon Bedrock Managed Agents for OpenAI is in preview: AWS runs the Codex agent loop and session state, while commands and tools stay on compute you control.</description>
 <category>AI Tools</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -52,6 +58,9 @@
 <item><title>OpenAI May Sell Its Own AI Chips and Let Ads Pay for Free ChatGPT</title><link>https://blog.autojukti.com/articles/openai-chip-sales-ads-free-chatgpt-2027.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/openai-chip-sales-ads-free-chatgpt-2027.html</guid><description>The Financial Times reports OpenAI is considering selling its Jalapeño AI chip to other companies in 2027 and expects advertising to cover the cost of free ChatGPT users.</description>
 <category>Chips</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Oracle Reportedly Borrowing From Broadcom to Buy OpenAI&#x27;s Chips</title><link>https://blog.autojukti.com/articles/oracle-broadcom-loan-openai-jalapeno-chips.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/oracle-broadcom-loan-openai-jalapeno-chips.html</guid><description>The Information reported Oracle arranged a large Broadcom loan to buy OpenAI&#x27;s custom Jalapeño chips and lease them back. Reuters could not immediately verify it.</description>
+<category>Chips</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Record 228 New AI Models Released in One Quarter, SemiAnalysis Counts</title><link>https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</guid><description>SemiAnalysis counted 228 AI model releases in Q4 2026, about three a day, with most coming from outside the four biggest labs.</description>
 <category>AI News</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -73,12 +82,18 @@
 <item><title>South Korea: Businesses Stay Responsible When AI Agents Handle Personal Data</title><link>https://blog.autojukti.com/articles/south-korea-ai-agent-privacy-guide.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/south-korea-ai-agent-privacy-guide.html</guid><description>South Korea&#x27;s privacy regulator published guidance on 28 December saying companies, not users, carry responsibility when AI agents process personal data.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>SpaceX Reportedly Used Claude to Train Grok — Musk Disputes the Story</title><link>https://blog.autojukti.com/articles/spacex-claude-grok-training-dispute.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/spacex-claude-grok-training-dispute.html</guid><description>The New York Times reported SpaceX engineers covertly used Anthropic models to train Grok and lost access last month. Elon Musk disputed parts of the account.</description>
+<category>AI News</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Telegram&#x27;s TinyASR Turns Speech to Text Offline in 75 Languages</title><link>https://blog.autojukti.com/articles/telegram-tinyasr-offline-speech-75-languages.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/telegram-tinyasr-offline-speech-75-languages.html</guid><description>Telegram Messenger published TinyASR, an offline speech recognition library with small models of about 30 to 38 MiB per language pack covering 75 languages, now under the Apache 2.0 licence.</description>
 <category>AI Tools</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>US AI Chip Export Law Takes Effect on 1 January 2027</title><link>https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html</guid><description>A new US law tightening exports of advanced AI chips becomes law on 1 January 2027, even though President Trump refused to sign it.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Xiaomi&#x27;s Robot Model Worked a 20-Hour Factory Shift</title><link>https://blog.autojukti.com/articles/xiaomi-robotics-2-factory-run.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/xiaomi-robotics-2-factory-run.html</guid><description>Xiaomi released Robotics-2 on 30 December, saying two robots folded 3,294 boxes over 20 continuous hours. Its own scored test finished 54.2 percent of tasks.</description>
+<category>AI Tools</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Facebook Comment to DM: How Keyword Automation Captures Leads</title><link>https://blog.autojukti.com/articles/facebook-comment-to-dm.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/facebook-comment-to-dm.html</guid><description>How a comment with a keyword can start a Messenger chat and turn interest into a saved lead.</description>
 <category>Facebook &amp; Messenger</category><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate></item>
