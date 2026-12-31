@@ -1,6 +1,6 @@
 ---
-title: "5 Email Sequences Every Small Business Should Automate"
-description: "Welcome, follow-up, reminder, after-purchase and check-in emails, with what to write in each."
+title: "Email Marketing Automation: 5 Sequences Every Small Business Should Automate"
+description: "Email marketing automation for small business: welcome, follow-up, reminder, after-purchase and check-in sequences, with what to write in each."
 category: "Tutorials"
 date: 2026-12-27
 author: "Md Jahidul Islam"
@@ -84,3 +84,19 @@ Send something that is useful to them: a new service, a seasonal tip or a releva
 If you are choosing only one, start where your loss is biggest. If many people ask and disappear, build the enquiry follow-up. If people forget appointments, build reminders. If you collect sign-ups but never contact them, build the welcome sequence.
 
 Review replies and questions every month. When customers ask the same thing after an email, improve that email. Small, steady changes are what make a sequence useful.
+
+## Frequently asked questions
+
+### What is email marketing automation?
+
+Email marketing automation means writing a set of emails once and letting the system send them when a trigger happens, such as a sign-up, an enquiry or a purchase. You choose the trigger and the timing; the sending happens by itself.
+
+### Which email sequence should a small business build first?
+
+Start with the one that fixes your biggest leak. If many people ask and disappear, build the enquiry follow-up. If people forget appointments, build reminders. If you collect sign-ups but never contact them, build the welcome sequence.
+
+### Should I buy an email list for marketing?
+
+No. Email only people who gave you their address and agreed to hear from you, do not buy lists, and put an easy unsubscribe link in marketing emails.
+
+AutoJukti builds [email automation](https://autojukti.com) systems for small businesses, alongside Facebook, Messenger, website and lead automation.
