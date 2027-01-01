@@ -1,12 +1,12 @@
 ---
-title: "Messenger Automation vs Hiring a Night-Shift Employee"
-description: "A fair comparison of automation and a night-shift person, including when you should hire instead."
+title: "Facebook Messenger Chatbot Service vs Hiring a Night-Shift Employee"
+description: "Facebook Messenger chatbot service or a night-shift employee? A fair comparison for small businesses, including when you should hire a person instead."
 category: "Business Tips"
 date: 2026-12-27
 author: "Md Mridul Ahamed"
 ---
 
-Messages keep arriving after closing time, and you want them answered. You have two obvious choices: hire someone for the night, or set up Messenger automation. Neither is always right. This comparison will help you decide for your own situation.
+Messages keep arriving after closing time, and you want them answered. You have two obvious choices: hire someone for the night, or set up a Facebook Messenger chatbot service. Neither is always right. This comparison will help you decide for your own situation.
 
 ## What a night-shift employee does well
 
@@ -93,3 +93,20 @@ Fix these first. A messy process becomes a faster messy process when automated.
 ## The short version
 
 Automation is strong at speed and repetition. People are strong at judgement and care. Use each for what it does well, be clear with customers about who they are talking to, and review the results after a few weeks.
+
+
+## Frequently asked questions
+
+### What is a Facebook Messenger chatbot service?
+
+A Facebook Messenger chatbot service sets up automated replies on your business Page's Messenger inbox. It answers common questions immediately at any hour, collects the customer's name, number and need, and marks difficult chats for a person to take over.
+
+### Can a Messenger chatbot replace a night-shift employee?
+
+For standard questions such as price, stock, delivery area, payment method and opening hours, automation can handle the night inbox well. For complaints, bargaining and sensitive or unusual messages, a trained person is still better — many businesses combine both.
+
+### When should a business hire instead of automating Messenger?
+
+Hire first if most night messages need judgement, if you receive only a few messages you can answer comfortably, or if nobody can handle the chats automation passes on. A messy process becomes a faster messy process when automated.
+
+AutoJukti builds [Messenger automation](https://autojukti.com) for small businesses, alongside Facebook, website, lead and email automation.
