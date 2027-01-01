@@ -22,12 +22,18 @@
 <item><title>China&#x27;s First Standalone AI Law Reaches Lawmakers for a First Reading</title><link>https://blog.autojukti.com/articles/china-draft-ai-law-first-reading.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/china-draft-ai-law-first-reading.html</guid><description>China&#x27;s draft Artificial Intelligence Law, with 81 articles, went to the National People&#x27;s Congress Standing Committee on 28 December. It is a proposal, not law yet.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Claude Desktop Device Scan Faces a Federal Class Action in the US</title><link>https://blog.autojukti.com/articles/claude-desktop-umber-finch-class-action.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/claude-desktop-umber-finch-class-action.html</guid><description>Two US users filed a class action over the Umber Finch module in Claude Desktop, alleging device data was collected without notice or consent. The claims are allegations, not a court finding.</description>
+<category>AI Policy</category><pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Claude Opus 5.6 and Sonnet 5.6 Arrive at the Same Price as Before</title><link>https://blog.autojukti.com/articles/claude-opus-sonnet-5-6.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/claude-opus-sonnet-5-6.html</guid><description>Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on 21 December, keeping API prices flat and making Sonnet the free-plan default.</description>
 <category>AI Models</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Codex Cloud Can Now Preview iPhone and iPad Apps Live</title><link>https://blog.autojukti.com/articles/codex-cloud-iphone-ipad-live-previews.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/codex-cloud-iphone-ipad-live-previews.html</guid><description>OpenAI added live iPhone and iPad app previews to Codex Cloud. You can describe an app, try it beside the chat, and ask for changes without a Mac — but installing still needs Xcode.</description>
 <category>AI Tools</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>FCC Clears Starcloud for Up to 88,000 Orbital Data Centre Satellites</title><link>https://blog.autojukti.com/articles/fcc-starcloud-orbital-data-center-satellites.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/fcc-starcloud-orbital-data-center-satellites.html</guid><description>The US FCC authorised Starcloud on 31 December to deploy up to 88,000 orbital data centre satellites, with milestones running to 2040. A licence is not a working data centre.</description>
+<category>AI News</category><pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Google Adds Safeguards So Gemini Cannot Help Break Encryption</title><link>https://blog.autojukti.com/articles/gemini-carbon-neon-cryptanalysis-safeguards.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/gemini-carbon-neon-cryptanalysis-safeguards.html</guid><description>Google DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to stop the models being used against widely used encryption.</description>
 <category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -40,6 +46,9 @@
 <item><title>GPT-Live-1.2: ChatGPT&#x27;s Voice Can Now See Through Your Camera</title><link>https://blog.autojukti.com/articles/gpt-live-1-2-voice-that-can-see.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/gpt-live-1-2-voice-that-can-see.html</guid><description>OpenAI released GPT-Live-1.2 on 18 December, a voice model that listens, speaks and watches live video or your phone screen at the same time.</description>
 <category>AI Models</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Grok 5 Beta Opens to Testers, Engineering Claim Still Unchecked</title><link>https://blog.autojukti.com/articles/grok-5-beta-spacex-engineering-tests.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/grok-5-beta-spacex-engineering-tests.html</guid><description>SpaceX opened a Grok 5 beta on 31 December for Ultra subscribers and invited testers. Its index score now has an independent listing, but its engineering win claim uses private tests.</description>
+<category>AI Models</category><pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Grok Bot Can Now Use Grok Build — but Grok 4.8 Is Still Not Public</title><link>https://blog.autojukti.com/articles/grok-bot-grok-build-grok-4-8.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/grok-bot-grok-build-grok-4-8.html</guid><description>Elon Musk says Grok Bot can use the Grok Build coding agent. Separately, Grok 4.8 has still not had a public release, despite months of claims.</description>
 <category>AI Tools</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -64,6 +73,9 @@
 <item><title>Record 228 New AI Models Released in One Quarter, SemiAnalysis Counts</title><link>https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</guid><description>SemiAnalysis counted 228 AI model releases in Q4 2026, about three a day, with most coming from outside the four biggest labs.</description>
 <category>AI News</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>River-1 Base: A Huge Open-Weight Model Almost Nobody Can Run at Home</title><link>https://blog.autojukti.com/articles/river-1-base-open-weight-model.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/river-1-base-open-weight-model.html</guid><description>River AI published River-1 Base on 31 December, a 2.66 trillion parameter base model with downloadable weights, a custom licence and no benchmark table.</description>
+<category>AI Models</category><pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Ant Group&#x27;s Robbyant Raises 6 Billion Yuan to Build Robot Brains</title><link>https://blog.autojukti.com/articles/robbyant-ant-group-robot-ai-funding.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/robbyant-ant-group-robot-ai-funding.html</guid><description>Robbyant, the embodied-AI company founded by Ant Group in December 2024, announced a 6 billion yuan Series A round on 29 December backed by more than 20 investors.</description>
 <category>AI News</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -88,6 +100,9 @@
 <item><title>Telegram&#x27;s TinyASR Turns Speech to Text Offline in 75 Languages</title><link>https://blog.autojukti.com/articles/telegram-tinyasr-offline-speech-75-languages.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/telegram-tinyasr-offline-speech-75-languages.html</guid><description>Telegram Messenger published TinyASR, an offline speech recognition library with small models of about 30 to 38 MiB per language pack covering 75 languages, now under the Apache 2.0 licence.</description>
 <category>AI Tools</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>US Agencies Move Some Encryption to Early Retirement After AI Research</title><link>https://blog.autojukti.com/articles/us-agencies-cryptography-early-retirement-ai.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/us-agencies-cryptography-early-retirement-ai.html</guid><description>Five US agencies named older cryptography for priority retirement after AI maths research lowered the cost of recovering private keys, a 1 January briefing reported.</description>
+<category>AI Safety</category><pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>US AI Chip Export Law Takes Effect on 1 January 2027</title><link>https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/us-ai-chip-export-law-january-2027.html</guid><description>A new US law tightening exports of advanced AI chips becomes law on 1 January 2027, even though President Trump refused to sign it.</description>
 <category>AI Policy</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -97,8 +112,8 @@
 <item><title>Facebook Comment to DM: How Keyword Automation Captures Leads</title><link>https://blog.autojukti.com/articles/facebook-comment-to-dm.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/facebook-comment-to-dm.html</guid><description>How a comment with a keyword can start a Messenger chat and turn interest into a saved lead.</description>
 <category>Facebook &amp; Messenger</category><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate></item>
-<item><title>5 Email Sequences Every Small Business Should Automate</title><link>https://blog.autojukti.com/articles/five-email-sequences.html</link>
-<guid isPermaLink="true">https://blog.autojukti.com/articles/five-email-sequences.html</guid><description>Welcome, follow-up, reminder, after-purchase and check-in emails, with what to write in each.</description>
+<item><title>Email Marketing Automation: 5 Sequences Every Small Business Should Automate</title><link>https://blog.autojukti.com/articles/five-email-sequences.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/five-email-sequences.html</guid><description>Email marketing automation for small business: welcome, follow-up, reminder, after-purchase and check-in sequences, with what to write in each.</description>
 <category>Tutorials</category><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate></item>
 <item><title>How We Built Student Tools: A Free Platform for Bangladeshi Students</title><link>https://blog.autojukti.com/articles/how-we-built-student-tools.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/how-we-built-student-tools.html</guid><description>What is inside Student Tools, the technology behind it and the thinking that guides it.</description>
