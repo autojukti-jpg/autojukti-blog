@@ -10,12 +10,18 @@
 <item><title>Alibaba Ships Qwen-Image-3.5 and Qwen-Audio-4 in One Day</title><link>https://blog.autojukti.com/articles/alibaba-qwen-image-audio-models.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/alibaba-qwen-image-audio-models.html</guid><description>Alibaba released an image model it says stays consistent through more than 100 edits, plus a three-model voice family, on 30 December. Both are hosted only.</description>
 <category>AI Models</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Claude Chat Titles Were Sent to an Outside Vendor for Over Two Years</title><link>https://blog.autojukti.com/articles/anthropic-claude-chat-titles-sent-to-sift.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/anthropic-claude-chat-titles-sent-to-sift.html</guid><description>Anthropic says Claude chat, project and artifact titles were unintentionally sent to fraud-detection vendor Sift from June 2024 to December 2026. Full conversations were not shared, it says.</description>
+<category>AI Safety</category><pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Anthropic Switches Off Hidden Claude Desktop Device Check</title><link>https://blog.autojukti.com/articles/anthropic-claude-desktop-umber-finch-check-off.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/anthropic-claude-desktop-umber-finch-check-off.html</guid><description>Anthropic disabled an experimental device inspection module in Claude Desktop after a researcher found extensive system checks. The company says it did not read chats.</description>
 <category>AI Safety</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
 <item><title>Anthropic Foiled Hacking Attempts Like the Google Breach, Source Says</title><link>https://blog.autojukti.com/articles/anthropic-foiled-hacking-attempts.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/anthropic-foiled-hacking-attempts.html</guid><description>Anthropic detected and blocked attempts similar to those disclosed by Google, with no indication anything was stolen, a source told Reuters on 30 December.</description>
 <category>AI Safety</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Arcee Releases Two Large Open-Weight Models, Neo Flash and Neo Lite</title><link>https://blog.autojukti.com/articles/arcee-neo-flash-neo-lite-open-models.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/arcee-neo-flash-neo-lite-open-models.html</guid><description>US startup Arcee AI released Neo-Flash-Base and Neo-Lite-Base on 1 January 2027, open-weight base models with 426 billion and 206 billion parameters. They are not chat assistants yet.</description>
+<category>AI Models</category><pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>AWS Now Runs OpenAI Codex Agents Inside Bedrock</title><link>https://blog.autojukti.com/articles/aws-bedrock-managed-agents-openai-preview.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/aws-bedrock-managed-agents-openai-preview.html</guid><description>Amazon Bedrock Managed Agents for OpenAI is in preview: AWS runs the Codex agent loop and session state, while commands and tools stay on compute you control.</description>
 <category>AI Tools</category><pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -58,6 +64,9 @@
 <item><title>Intruder Got Into Mistral&#x27;s Vibe Sandboxes — Code and Keys May Have Leaked</title><link>https://blog.autojukti.com/articles/mistral-vibe-sandbox-breach.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/mistral-vibe-sandbox-breach.html</guid><description>Mistral told affected customers an intruder accessed a limited number of Vibe cloud sandboxes created on 3 and 4 November. What was copied is still unknown.</description>
 <category>AI Safety</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>New York&#x27;s AI Safety Law Is Now in Force With a 72-Hour Clock</title><link>https://blog.autojukti.com/articles/new-york-raise-act-ai-safety-law-effect.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/new-york-raise-act-ai-safety-law-effect.html</guid><description>New York&#x27;s RAISE Act took effect on 1 January 2027. Frontier AI developers must report critical safety incidents within 72 hours and publish transparency reports for new models.</description>
+<category>AI Policy</category><pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Nvidia&#x27;s AI Chips Now Use 6–9% of the World&#x27;s EUV Capacity, Epoch AI Estimates</title><link>https://blog.autojukti.com/articles/nvidia-euv-capacity-epoch-ai.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/nvidia-euv-capacity-epoch-ai.html</guid><description>Epoch AI estimates Nvidia&#x27;s AI chips used 6 to 9 percent of global EUV lithography capacity in 2026, up from about 1 percent in 2023, mostly for memory.</description>
 <category>Chips</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -67,9 +76,15 @@
 <item><title>OpenAI May Sell Its Own AI Chips and Let Ads Pay for Free ChatGPT</title><link>https://blog.autojukti.com/articles/openai-chip-sales-ads-free-chatgpt-2027.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/openai-chip-sales-ads-free-chatgpt-2027.html</guid><description>The Financial Times reports OpenAI is considering selling its Jalapeño AI chip to other companies in 2027 and expects advertising to cover the cost of free ChatGPT users.</description>
 <category>Chips</category><pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Codex Desktop Sent Code Changes Even With Analytics Turned Off</title><link>https://blog.autojukti.com/articles/openai-codex-desktop-git-diff-analytics-bug.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/openai-codex-desktop-git-diff-analytics-bug.html</guid><description>OpenAI confirmed a bug shipped in June 2026 made Codex Desktop upload local Git diffs even when analytics was disabled. The feature is now disabled and stored data is being deleted.</description>
+<category>AI Safety</category><pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Oracle Reportedly Borrowing From Broadcom to Buy OpenAI&#x27;s Chips</title><link>https://blog.autojukti.com/articles/oracle-broadcom-loan-openai-jalapeno-chips.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/oracle-broadcom-loan-openai-jalapeno-chips.html</guid><description>The Information reported Oracle arranged a large Broadcom loan to buy OpenAI&#x27;s custom Jalapeño chips and lease them back. Reuters could not immediately verify it.</description>
 <category>Chips</category><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item>
+<item><title>Plaud Breach Exposed Some Users&#x27; Recordings and Transcripts</title><link>https://blog.autojukti.com/articles/plaud-recordings-transcripts-breach.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/plaud-recordings-transcripts-breach.html</guid><description>AI note-taking firm Plaud says an unauthorised actor accessed some customers&#x27; recordings, transcriptions and AI summaries in its cloud storage. It has not said how many people were affected.</description>
+<category>AI News</category><pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate></item>
 <item><title>Record 228 New AI Models Released in One Quarter, SemiAnalysis Counts</title><link>https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/record-228-ai-models-q4-2026.html</guid><description>SemiAnalysis counted 228 AI model releases in Q4 2026, about three a day, with most coming from outside the four biggest labs.</description>
 <category>AI News</category><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate></item>
@@ -118,8 +133,8 @@
 <item><title>How We Built Student Tools: A Free Platform for Bangladeshi Students</title><link>https://blog.autojukti.com/articles/how-we-built-student-tools.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/how-we-built-student-tools.html</guid><description>What is inside Student Tools, the technology behind it and the thinking that guides it.</description>
 <category>Tutorials</category><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate></item>
-<item><title>Messenger Automation vs Hiring a Night-Shift Employee</title><link>https://blog.autojukti.com/articles/messenger-automation-vs-night-shift.html</link>
-<guid isPermaLink="true">https://blog.autojukti.com/articles/messenger-automation-vs-night-shift.html</guid><description>A fair comparison of automation and a night-shift person, including when you should hire instead.</description>
+<item><title>Facebook Messenger Chatbot Service vs Hiring a Night-Shift Employee</title><link>https://blog.autojukti.com/articles/messenger-automation-vs-night-shift.html</link>
+<guid isPermaLink="true">https://blog.autojukti.com/articles/messenger-automation-vs-night-shift.html</guid><description>Facebook Messenger chatbot service or a night-shift employee? A fair comparison for small businesses, including when you should hire a person instead.</description>
 <category>Business Tips</category><pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate></item>
 <item><title>What Is AI Automation? A Simple Guide for Bangladeshi Businesses</title><link>https://blog.autojukti.com/articles/what-is-ai-automation.html</link>
 <guid isPermaLink="true">https://blog.autojukti.com/articles/what-is-ai-automation.html</guid><description>AI automation in plain English: what it can do, what it cannot, and how to choose your first task.</description>

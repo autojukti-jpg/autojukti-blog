@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="../favicon.png">
+<title>Plaud Breach Exposed Some Users&#x27; Recordings and Transcripts — AutoJukti</title>
+<link rel="canonical" href="https://blog.autojukti.com/articles/plaud-recordings-transcripts-breach.html">
+<meta property="og:url" content="https://blog.autojukti.com/articles/plaud-recordings-transcripts-breach.html">
+<meta name="description" content="AI note-taking firm Plaud says an unauthorised actor accessed some customers&#x27; recordings, transcriptions and AI summaries in its cloud storage. It has not said how many people were affected.">
+<meta property="og:title" content="Plaud Breach Exposed Some Users&#x27; Recordings and Transcripts">
+<meta property="og:description" content="AI note-taking firm Plaud says an unauthorised actor accessed some customers&#x27; recordings, transcriptions and AI summaries in its cloud storage. It has not said how many people were affected.">
+<meta property="og:image" content="../images/plaud-recordings-transcripts-breach.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1321115196335980" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#090d1a;--fg:#eaf0ff;--mut:#97a3c4;--card:#121a30;--line:#25304f;--blue:#3d7bff;--cyan:#36d6e7;--vio:#9b7bff;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f4f6fc;--fg:#101731;--mut:#525d7d;--card:#fff;--line:#dbe1f0;--blue:#2457d6;--cyan:#0b7f92;--vio:#6a45d6;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2;margin:0;text-wrap:balance}
+.w{max-width:1100px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}header .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.logo{font:700 20px Sora,sans-serif;margin-right:auto}.logo b{color:var(--cyan)}
+nav{display:flex;gap:16px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a{color:var(--mut)}nav a:hover{color:var(--fg)}
+nav a{padding:5px 12px;border:2px solid transparent;border-radius:999px}
+nav a.active{border-color:#fff;color:var(--fg);font-weight:700;background:rgba(255,255,255,.10)}
+html[data-theme=light] nav a.active{border-color:#0b1220;background:rgba(11,18,32,.07)}
+
+button,.btn{font:500 14px Inter,sans-serif;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 16px;cursor:pointer;display:inline-block}
+.pri{background:#2f66e8;border-color:#2f66e8;color:#fff}
+a.btn{text-decoration:none;color:var(--fg);font-weight:600}
+a.btn.pri{color:#fff;background:#2f66e8}
+a.btn:hover{filter:brightness(1.15)}
+.hero{position:relative;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-block:72px}.hero h1{font-size:clamp(32px,6vw,58px);max-width:13em}.hero p{color:var(--mut);max-width:36em}
+section{margin-top:56px}.head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feat{display:grid;gap:18px;grid-template-columns:1.7fr 1fr}.side{display:grid;gap:18px}
+@media(max-width:700px){.feat{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;transition:transform .25s;display:block}
+.card:hover{transform:perspective(700px) rotateX(3deg) translateY(-4px)}
+.cov{aspect-ratio:16/8;background:linear-gradient(135deg,#1c3b8f,#0e7f9a 60%,#5b3fb5)}
+.body{padding:14px}.body h3{font-size:16px;margin:4px 0}.big h3{font-size:24px}.meta{color:var(--mut);font-size:12px}
+.cat{color:var(--cyan);font-size:12px;font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chips span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--mut)}
+ol.rank{margin:0;padding:0;list-style:none}ol.rank li{display:flex;gap:16px;border-bottom:1px solid var(--line);padding:12px 0}ol.rank i{font:700 22px Sora;color:var(--cyan);font-style:normal}
+.news{text-align:center;padding:36px 16px}.news .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+footer{margin-top:56px;border-top:1px solid var(--line);color:var(--mut)}footer .w{padding-block:24px;display:flex;gap:16px;flex-wrap:wrap}
+.article{max-width:760px;margin:auto;padding-block:48px}.article h1{font-size:clamp(28px,5vw,44px);margin:10px 0}
+.article h2{margin:32px 0 10px}.article h3{margin:24px 0 8px}.article a{color:var(--cyan);text-decoration:underline}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+article a.btn,a.btn{text-decoration:none!important;color:var(--fg)!important;font-weight:600}
+article a.btn.pri,a.btn.pri{color:#fff!important;background:#2f66e8!important;border-color:#2f66e8!important}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+#menu-btn{display:none;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:18px;cursor:pointer}
+@media(max-width:760px){header .w{flex-wrap:nowrap;gap:10px;padding-block:10px;position:relative}header .logo img{height:38px!important}#menu-btn{display:block;margin-left:auto}#th{white-space:nowrap;padding:6px 10px;font-size:12px;flex-shrink:0}header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;gap:4px;padding:12px 16px;z-index:50}header nav.open{display:flex}header nav a{white-space:nowrap;padding:10px 14px;font-size:16px}}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+#th{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:17px;cursor:pointer;line-height:1.2}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+@media(max-width:760px){.hero-btns{flex-direction:column;align-items:flex-start;gap:16px;margin-top:28px}}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.card img.covimg{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+#notify{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:560px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:none}
+#notify h3{margin-bottom:6px}#notify .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#notify input{flex:1;min-width:180px;padding:9px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+
+.article{max-width:760px;margin:auto;padding-block:40px}.article h1{font-size:clamp(28px,5vw,44px);margin:10px 0}
+.article h2{margin:32px 0 10px}.article h3{margin:24px 0 8px}.article a{color:var(--cyan);text-decoration:underline}
+.article img.hero-img{width:100%;border-radius:14px;margin:18px 0}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Plaud Breach Exposed Some Users' Recordings and Transcripts", "description": "AI note-taking firm Plaud says an unauthorised actor accessed some customers' recordings, transcriptions and AI summaries in its cloud storage. It has not said how many people were affected.", "image": ["https://blog.autojukti.com/images/plaud-recordings-transcripts-breach.png"], "datePublished": "2027-01-02T12:00:00Z", "author": {"@type": "Organization", "name": "AutoJukti Team"}, "publisher": {"@type": "Organization", "name": "AutoJukti", "logo": {"@type": "ImageObject", "url": "https://blog.autojukti.com/logo.png"}}, "mainEntityOfPage": "https://blog.autojukti.com/articles/plaud-recordings-transcripts-breach.html"}</script>
+</head><body>
+<header><div class="w"><a class="logo" href="../index.html"><img src="../logo.png" alt="AutoJukti Blog" style="height:46px;width:auto;display:block"></a><nav>
+<a href="../index.html">Home</a><a href="../articles.html">Articles</a><a href="../feed.html">Feed</a><a href="../tools.html">AI Tools</a>
+<a href="../tutorials.html">Tutorials</a><a href="../services.html">Services</a><a href="../contact.html">Contact</a></nav>
+<button id="th" aria-label="Dark / Light mode" title="Dark / Light">🌙</button><button id="menu-btn" aria-label="Menu">☰</button></div></header>
+<main class="w"><article class="article">
+<span class="cat">AI News</span>
+<h1>Plaud Breach Exposed Some Users&#x27; Recordings and Transcripts</h1>
+<p class="meta">AutoJukti Team · 02 Jan 2027</p>
+<img class="hero-img" src="../images/plaud-recordings-transcripts-breach.png" alt="">
+<p>AI note-taking company Plaud has reported a cybersecurity incident in which some customers&#x27; voice recordings, transcriptions and AI summaries were accessed by an unauthorised actor, Channel News Asia reported on 1 January 2027. Plaud makes small recorders and wearables that turn conversations into written notes with AI.</p>
+<p>The company said in a notice on 31 December that it detected potential unauthorised activity in a limited portion of its Amazon Web Services cloud storage on 15 December. On 31 December it found that certain files belonging to some customer workspaces were affected. The information affected varies by individual, and Plaud said it has no evidence so far that the data has been misused.</p>
+<p>Plaud said it shut down the unauthorised access, notified law enforcement and hired independent cybersecurity experts. It told Channel News Asia that its global operations are undisrupted, its devices remain secure, and the unauthorised access has been remediated. Customers will receive an email confirming whether their information was affected.</p>
+<p>Important details are still missing. Plaud did not say how many customers were affected, how the unauthorised access happened, or how long it lasted. It also warned customers to be careful with unexpected emails, calls or messages about the incident, saying it will never ask for a password, verification code or full payment details.</p>
+<h2>What it means for you</h2>
+<p>A recording is more sensitive than a note, because it holds real voices and everything said around the main point. If you record meetings or classes with any AI tool, ask where the audio is stored, who can open it, and how you delete it. Keep truly private conversations out of cloud recorders, and delete old recordings you no longer need.</p>
+<p>Source: <a href="https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676" target="_blank" rel="noopener">Channel News Asia</a></p>
+<p class="meta">Source: <a href="https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676" target="_blank" rel="noopener">Channel News Asia</a></p>
+<p><a class="btn pri" href="https://m.me/atuojukt">Talk to AutoJukti on Messenger</a>
+<a class="btn" href="../index.html#news">Read more news</a></p>
+<div data-rafi-funnel="student-tools" style="margin:28px 0;padding:18px;border:1px solid #dbe4f5;border-radius:14px;background:#f4f7ff">
+<strong>Free tools for Bangladeshi students</strong>
+<p style="margin:8px 0">AutoJukti's Student Tools is free: <a href="https://student.autojukti.com/cgpa-calculator/">CGPA calculator</a>, <a href="https://student.autojukti.com/result/">SSC/HSC &amp; Diploma result check</a>, and a <a href="https://student.autojukti.com/weekly-exam/">free weekly live exam</a> every Thursday 9pm (Dhaka). Want to learn coding free in Bangla? Try <a href="https://code.autojukti.com/">CodeLearn</a>.</p>
+</div></article></main>
+<footer><div class="w"><span>AutoJukti — Smart Automation for Smart Business!</span>
+<a href="../index.html">All articles</a><a href="https://autojukti.com">autojukti.com</a></div></footer>
+<script>(function(){var p=location.pathname.split('/').pop()||'index.html';if(location.pathname.indexOf('/articles/')>-1)p='articles.html';if(p==='article.html')p='articles.html';document.querySelectorAll('header nav a').forEach(function(a){var h=(a.getAttribute('href')||'').split('/').pop();if(h===p)a.classList.add('active')})})();</script><script>document.getElementById('menu-btn').onclick=function(){document.querySelector('header nav').classList.toggle('open')};</script><script>(function(){try{var d=/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?'mobile':'desktop';var e='';var b=JSON.stringify({site:'blog',page:location.pathname,referrer:document.referrer||'',device:d,email:e});if(navigator.sendBeacon){navigator.sendBeacon('https://n8n-f2ty.srv1670697.hstgr.cloud/webhook/autojukti-traffic',new Blob([b],{type:'text/plain'}));}else{fetch('https://n8n-f2ty.srv1670697.hstgr.cloud/webhook/autojukti-traffic',{method:'POST',headers:{'Content-Type':'text/plain'},body:b,keepalive:true}).catch(function(){});}}catch(_){}})();</script></body></html>
