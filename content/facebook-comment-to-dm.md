@@ -1,6 +1,6 @@
 ---
-title: "Facebook Comment to DM: How Keyword Automation Captures Leads"
-description: "How a comment with a keyword can start a Messenger chat and turn interest into a saved lead."
+title: "Facebook Comment Automation: Turn Comments into Messenger Leads"
+description: "Facebook comment automation explained: a keyword comment triggers a Messenger reply, captures the lead, and hands unusual questions to a person."
 category: "Facebook & Messenger"
 date: 2026-12-27
 author: "Piyas Roy"
@@ -8,7 +8,7 @@ author: "Piyas Roy"
 
 You publish a post about a new product or course. Soon the comments start: “price?”, “details please”, “interested”. Then you get busy. Some people receive an answer after many hours, and a few never receive one.
 
-Comment-to-DM automation is built for this moment. It notices a comment, replies, and continues the conversation in Messenger.
+Facebook comment automation is built for this moment. It notices a comment, replies, and continues the conversation in Messenger — this comment-to-DM flow is one part of [Facebook automation](https://autojukti.com) for a business Page.
 
 ## How the flow works
 
@@ -83,3 +83,17 @@ Before spending money on boosting a post, test the whole journey from a differen
 After the post goes live, read the conversations. If many people stop at the same question, the question may be unclear or too early. Change it and watch again.
 
 Comment-to-DM does not sell for you. It makes sure that a person who raised their hand gets a quick answer and is not forgotten. What happens next still depends on your product, your price and how well your team follows up.
+
+## Frequently asked questions
+
+### What is Facebook comment automation?
+
+Facebook comment automation watches your post for a keyword comment, posts a short public reply, and continues in Messenger with the promised details. When the person shares a name or number, it is saved as a lead and your team is told.
+
+### Which keyword should a post ask people to comment?
+
+One short, natural keyword per post is usually enough — for example PRICE, DETAILS, ORDER, CLASS or BOOK. Include the variations your customers really type, including Bangla written in English letters such as "dam" or "koto".
+
+### Can comment automation message anyone on Facebook?
+
+No. Message people in response to their own action, use tools that work through Meta's official platform, and do not send unrelated advertisements in the chat. Complaints and unusual questions should go to a person, not the automation.
